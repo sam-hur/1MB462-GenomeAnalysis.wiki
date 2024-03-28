@@ -59,6 +59,17 @@ To ensure transparency throughout the workflow of the project over the coming we
 The following timeline is proposed to ensure that project targets are met in a timely manner. This timeline may change in the future according to project completion/progress.
 
 ```insert timeline table here```
-
-# Progress tracker
-```insert table here```
+| Completed | Date | Action | Time Budget | Tools | System |
+|---|---|---|---|---|---|
+|| 2024/03/28 - 2024/04/01 | Pre-planning | 2d | [Microsoft Visio](https://www.microsoft.com/en-us/microsoft-365/visio/flowchart-software) | local |
+|| 2024/04/02 - 2024/04/04 | (DNA) Assembly + QC | 3d | Spades, Canu, (QC) Quast, (QC) MUMmerplot | UPPMAX |
+|| 2024/04/06 - 2024/04/07 | (DNA) Annotation + QC | 2d | Prokka, eggNOGmapper | UPPMAX |
+|| 2024/04/09 | (RNA) Trimming | 1d | Trimmomatic | UPPMAX |
+|| 2024/04/11 - 2024/04/12 | (RNA > DNA) Aligner | 2d | BWA | UPPMAX |
+|| 2024/04/13 - 2024/04/17 | Differential Gene Expression | 5d | HtSeq, DESeq2 | UPPMAX, LOCAL |
+|| 2024/04/19 - 2024/04/21 | Syteny Comparison | 3d | NA | Local |
+|| 2024/04/22 - 2024/04/24 | Plasmid Identification | 2d | NA | Local |
+|| 2024/04/25 - 2024/04/26 | SNP Calling | 2d | NA | Local |
+|| 2024/04/27 - 2024/04/30 | Antibiotic Resistance | 4d | NA | Local |
+|| 2024/05/01 - 2024/05/12 | Analysis of Results | 12d | NA | Local |
+|| 2024/05/15 - 2024/05/19 | Build Presentation | 5d | Microsoft Powerpoint | Local 
