@@ -53,16 +53,18 @@ Therefore, while subject to change, the following file structure will be adopted
 ### Workflow flowchart
 To ensure transparency throughout the workflow of the project over the coming weeks, the following flowchart was drafted (note: this wiki serves as a living documentation of the project and progress therein. As the current iteration is not set in stone, the below workflow may change in future iterations/revisions):
 
-![Proj_Plan_FlowChart_bg](https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/c8cff934-1a2f-45e4-9a7f-85eab782f8e8)
+![Proj_Plan_FlowChart_bg](https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/1831b4c4-4b2d-498f-ab2f-ed25ff4968d3)
+
 
 ### Timeline
 The following timeline is proposed to ensure that project targets are met in a timely manner. This timeline may change in the future according to project completion/progress.
 
 | Completed | Date | Action | Time Budget | Tools | System |
 |:---:|---|---|---|---|---|
-|x| 2024/03/28 - 2024/04/01 | Pre-planning | 3d | [Microsoft Visio](https://www.microsoft.com/en-us/microsoft-365/visio/flowchart-software) | local |
+|| 2024/03/28 - 2024/04/29 | Pre-planning | 2d | [Microsoft Visio](https://www.microsoft.com/en-us/microsoft-365/visio/flowchart-software) | Local |
+|| 2024/03/30 - 2024/04/01 | QC + Raw data preprocessing + post-preprocessing QC | 3d | Trimmomatic, FastQC | UPPMAX |
 || 2024/04/02 - 2024/04/04 | (DNA) Assembly + QC | 3d | Spades, Canu, (QC) Quast, (QC) MUMmerplot | UPPMAX |
-|| 2024/04/05 - 2024/04/07 | Syteny Comparison (e.g., via MUMmerplot) | 3d | NA | Local |
+|| 2024/04/05 - 2024/04/07 | Syteny Comparison | 3d | MUMmerplot, 1 other (TBD) | Local |
 || 2024/04/09 - 2024/04/10 | (DNA) Annotation + QC | 2d | Prokka, eggNOGmapper | UPPMAX |
 || 2024/04/11 - 2024/04/12 | (RNA > DNA Mapping) Aligner | 2d | BWA | UPPMAX |
 || 2024/04/13 - 2024/04/17 | Differential Gene Expression | 5d | HtSeq, DESeq2 | UPPMAX, Local |
@@ -70,4 +72,4 @@ The following timeline is proposed to ensure that project targets are met in a t
 || 2024/04/25 - 2024/04/26 | SNP Calling | 2d | NA | Local |
 || 2024/04/27 - 2024/04/30 | Antibiotic Resistance | 4d | NA | Local |
 || 2024/05/01 - 2024/05/12 | Buffer time \| flex time \| additional analysis of results | 12d | NA | UPPMAX, Local |
-|| 2024/05/15 - 2024/05/19 | Build Presentation | 5d | Microsoft Powerpoint | Local 
+|| 2024/05/15 - 2024/05/19 | Build Presentation | 5d | Powerpoint | Local 
