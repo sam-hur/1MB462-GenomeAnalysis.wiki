@@ -1,11 +1,11 @@
-# (1MB462) Genome Analysis Project: Investigating vancomycin resistance in *Enteroccus Faecium* using RNA-seq and Tn-seq data.
+# (1MB462) Genome Analysis Project: Investigating vancomycin resistance in *Enteroccus Faecium*.
 ---
 ## Overview
 This is an independent project for the course [Genome Analysis](https://www.uu.se/en/study/syllabus?query=45635) at Uppsala University, Sweden (2024).
 
 The work outlined herein is based on the study by [Zhang et al., (2017)](https://doi.org/10.1186/s12864-017-4299-9). The data used is a replicate of that explored in the study, with  possible modifications made - where appropriate - prior to assignment of the course project.
 
-The project addresses the same concerns that are raised in the reference study, namely those surrounding an observed increase of antibiotic resistance in the nosocomial bacterium *E. Faecium*, which disproportionately affects immunocompromised patients.
+The project addresses the same concerns that are raised in the reference study, namely those surrounding an observed increase of antibiotic resistance in the nosocomial bacterium *E. faecium*, which disproportionately affects immunocompromised patients.
 
 ## Aims
 Explicitly, the project is aimed towards realizing and re-exploring the work done by the authors of the reference study, while limiting discussion to the context of current bioinformatic methodologies, tools, a biological interpretations of the results, and whether the project outcome is able to reconfirm their findings. The main analyses completed within the project concern:
