@@ -3,7 +3,7 @@
 ## Overview
 This is an independent project for the course [Genome Analysis](https://www.uu.se/en/study/syllabus?query=45635) at Uppsala University, Sweden (2024).
 
-The work outlined herein is based on the study by [Zhang et al., (2017)](https://doi.org/10.1186/s12864-017-4299-9). The data used is a replicate of that explored in the study, with  possible modifications made - where appropriate - prior to assignment of the course project.
+The work outlined is based on the study by [Zhang et al., (2017)](https://doi.org/10.1186/s12864-017-4299-9). The data used is a replicate of that explored in the study, with  possible modifications made - where appropriate - prior to assignment of the course project.
 
 The project addresses the same concerns that are raised in the reference study, namely those surrounding an observed increase of antibiotic resistance in the nosocomial bacterium *E. faecium*, which disproportionately affects immunocompromised patients.
 
@@ -17,9 +17,6 @@ As the project is done in close consideration of the reference study, it is hypo
 
 ## Study Data
 Study data has been sourced from the publicly-available data of the reference study, and has been made available through the [UPPMAX HPC servers](https://www.uppmax.uu.se/). The majority of the computation performed, and software used, was on this system.
-
-Additionally, the type of data explored includes:
-```insert table here```
 
 ## Software used
 Software compatibility was ensured prior to the course project assignments, and software versions controlled through modular availability on the UPPMAX servers.
@@ -43,9 +40,9 @@ A total list of software used, and their application, can be found below:
 # Project Plan
 ---
 ## Data Management
-Efficient management of the available data has been a strong argument towards indexing this course in a way that is manageable in the long run. 
+Strong emphasis has been placed on efficiently managing the available data such that is manageable in the long run. 
 
-Therefore, while subject to change, the following file structure will be adopted on the UPPMAX servers, which may not necessarily be equally reflected in the github repo (as only relevant code is pushed):
+Therefore, while subject to change, the following file structure will be used on the UPPMAX servers, which may not necessarily be equally reflected in the github repo (as only relevant code is pushed):
 
 ```
 1MB462-GenomeAnalysis/
@@ -126,9 +123,10 @@ Therefore, while subject to change, the following file structure will be adopted
 
 
 ## Workflow flowchart
-To ensure transparency throughout the workflow of the project over the coming weeks, the following flowchart was drafted (note: this wiki serves as a living documentation of the project and progress therein. As the current iteration is not set in stone, the below workflow may change in future iterations/revisions):
+To ensure transparency throughout the workflow of the project over the coming weeks, the following flowchart was drafted (note: this wiki serves as a living documentation of the project and progress therein. As the current iteration is not set in stone, the below workflow may change with future iterations/revisions):
 
-![Proj_Plan_FlowChart_bg](https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/a3eb0dd1-2eb7-4653-b479-8d7c05ccd3fe)
+![Proj_Plan_FlowChart_bg](https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/b1c6da17-57a7-4ad1-b470-992007ef539c)
+
 ## Timeline
 The following timeline is proposed to ensure that project targets are met in a timely manner. This timeline may change in the future according to project completion/progress.
 
