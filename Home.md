@@ -136,7 +136,7 @@ The following timeline is proposed to ensure that project targets are met in a t
 
 | Completed | Date | Action | Time Budget | Tools | System |
 |:---:|---|---|---|---|---|
-|| 2024/03/28 - 2024/04/29 | Pre-planning | 2d | [Microsoft Visio](https://www.microsoft.com/en-us/microsoft-365/visio/flowchart-software) | Local |
+|| 2024/03/28 - 2024/04/29 | Pre-planning | 2d | NA | Local |
 || 2024/03/30 - 2024/04/01 | QC + Raw data preprocessing + post-preprocessing QC | 3d | Trimmomatic, FastQC | UPPMAX |
 || 2024/04/02 - 2024/04/04 | (DNA) Assembly + QC | 3d | Spades, Canu, (QC) Quast, (QC) MUMmerplot | UPPMAX |
 || 2024/04/05 - 2024/04/07 | Syteny Comparison | 3d | MUMmerplot, 1 other (TBD) | Local |
