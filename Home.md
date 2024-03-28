@@ -1,12 +1,15 @@
+# Introduction
+---
 ## Overview
+## Aims
+### Research Questions
+
+## Study Data
+
+# Project Plan
 ---
+### Data Management
 
-### Aims
-
-### Study Data
-
-## Project Plan
----
 ### Workflow flowchart
 
 ### Timeline
