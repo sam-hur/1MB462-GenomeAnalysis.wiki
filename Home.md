@@ -26,7 +26,19 @@ Software compatibility was ensured prior to the course project assignments, and 
 
 A total list of software used, and their application, can be found below:
 
-```insert table here```
+| Analysis | Type | Software Installed | Tutorial |
+|---|---|---|---|
+| Reads Quality | Illumina | FastQC | [https://www.bioinformatics.babraham.ac.uk/projects/fastqc/](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) |
+| Reads preprocesing | Illumina | Trimmomatic | [http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf) |
+| DNA assembly | Illumina | Spades | [https://github.com/ablab/spades](https://github.com/ablab/spades) |
+| DNA assembly | PacBio/Nanopore | Canu | [https://canu.readthedocs.io/en/latest/tutorial.html](https://canu.readthedocs.io/en/latest/tutorial.html) |
+| Assembly evaluation | Fasta | Quast | [https://sourceforge.net/projects/quast/](https://sourceforge.net/projects/quast/) |
+| Assembly evaluation | MUMmerplot | MUMmerplot | [https://sourceforge.net/projects/mummer/](https://sourceforge.net/projects/mummer/) |
+| Annotation | Bacteria | Prokka | [https://github.com/tseemann/prokka#invoking-prokka](https://github.com/tseemann/prokka#invoking-prokka) | 
+| Annotation | All | eggNOGmapper | [https://github.com/eggnogdb/eggnog-mapper/wiki/](https://github.com/eggnogdb/eggnog-mapper/wiki/) | 
+| Mapping | DNA & Bacterial RNA | BWA | [http://bio-bwa.sourceforge.net/bwa.shtml](http://bio-bwa.sourceforge.net/bwa.shtml) |
+| Differential Expression | Count features | Htseq | [https://htseq.readthedocs.io/en/release_0.9.1/count.html#count](https://htseq.readthedocs.io/en/release_0.9.1/count.html#count) |
+| Differential Expression | Comparison | DESeq2 (R library) | [https://bioc.ism.ac.jp/packages/2.14/bioc/vignettes/DESeq2/inst/doc/beginner.pdf](https://bioc.ism.ac.jp/packages/2.14/bioc/vignettes/DESeq2/inst/doc/beginner.pdf) |
 
 # Project Plan
 ---
