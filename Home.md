@@ -128,7 +128,7 @@ Therefore, while subject to change, the following file structure will be adopted
 ### Workflow flowchart
 To ensure transparency throughout the workflow of the project over the coming weeks, the following flowchart was drafted (note: this wiki serves as a living documentation of the project and progress therein. As the current iteration is not set in stone, the below workflow may change in future iterations/revisions):
 
-![Proj_Plan_FlowChart_bg](https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/1831b4c4-4b2d-498f-ab2f-ed25ff4968d3)
+![Proj_Plan_FlowChart_bg](https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/5ab7f539-8af7-47a0-8827-6e56ad8e8d23)
 
 
 ### Timeline
