@@ -47,7 +47,82 @@ Efficient management of the available data has been a strong argument towards in
 
 Therefore, while subject to change, the following file structure will be adopted on the UPPMAX servers, which may not necessarily be equally reflected in the github repo (as only relevant code is pushed):
 
-```insert flowchart```
+```
+1MB462-GenomeAnalysis/
+├── analyses
+│   ├── 01_preprocessing
+│   │   ├── fastqc_raw
+│   │   ├── fastqc_trim
+│   │   └── trimming_software
+│   ├── 02_genome_assembly
+│   └── 03_structural_assembly
+├── code
+├── data
+│   ├── metadata
+│   ├── raw_data
+│   │   ├── genomics_data -> /proj/uppmax2024-2-7/Genome_Analysis/1_Zhang_2017/genomics_data
+│   │   │   ├── Illumina
+│   │   │   │   ├── E745-1.L500_SZAXPI015146-56_1_clean.fq.gz
+│   │   │   │   └── E745-1.L500_SZAXPI015146-56_2_clean.fq.gz
+│   │   │   ├── Nanopore
+│   │   │   │   └── E745_all.fasta.gz
+│   │   │   └── PacBio
+│   │   │       ├── m131023_233432_42174_c100519312550000001823081209281335_s1_X0.1.subreads.fastq.gz
+│   │   │       ├── m131023_233432_42174_c100519312550000001823081209281335_s1_X0.2.subreads.fastq.gz
+│   │   │       ├── m131023_233432_42174_c100519312550000001823081209281335_s1_X0.3.subreads.fastq.gz
+│   │   │       ├── m131024_200535_42174_c100563672550000001823084212221342_s1_p0.1.subreads.fastq.gz
+│   │   │       ├── m131024_200535_42174_c100563672550000001823084212221342_s1_p0.2.subreads.fastq.gz
+│   │   │       └── m131024_200535_42174_c100563672550000001823084212221342_s1_p0.3.subreads.fastq.gz
+│   │   └── transcriptomics_data -> /proj/uppmax2024-2-7/Genome_Analysis/1_Zhang_2017/transcriptomics_data
+│   │       ├── RNA-Seq_BH
+│   │       │   ├── trim_paired_ERR1797972_pass_1.fastq.gz
+│   │       │   ├── trim_paired_ERR1797972_pass_2.fastq.gz
+│   │       │   ├── trim_paired_ERR1797973_pass_1.fastq.gz
+│   │       │   ├── trim_paired_ERR1797973_pass_2.fastq.gz
+│   │       │   ├── trim_paired_ERR1797974_pass_1.fastq.gz
+│   │       │   ├── trim_paired_ERR1797974_pass_2.fastq.gz
+│   │       │   ├── trim_single_ERR1797972_pass_1.fastq.gz
+│   │       │   ├── trim_single_ERR1797972_pass_2.fastq.gz
+│   │       │   ├── trim_single_ERR1797973_pass_1.fastq.gz
+│   │       │   ├── trim_single_ERR1797973_pass_2.fastq.gz
+│   │       │   ├── trim_single_ERR1797974_pass_1.fastq.gz
+│   │       │   └── trim_single_ERR1797974_pass_2.fastq.gz
+│   │       ├── RNA-Seq_Serum
+│   │       │   ├── trim_paired_ERR1797969_pass_1.fastq.gz
+│   │       │   ├── trim_paired_ERR1797969_pass_2.fastq.gz
+│   │       │   ├── trim_paired_ERR1797970_pass_1.fastq.gz
+│   │       │   ├── trim_paired_ERR1797970_pass_2.fastq.gz
+│   │       │   ├── trim_paired_ERR1797971_pass_1.fastq.gz
+│   │       │   ├── trim_paired_ERR1797971_pass_2.fastq.gz
+│   │       │   ├── trim_single_ERR1797969_pass_1.fastq.gz
+│   │       │   ├── trim_single_ERR1797969_pass_2.fastq.gz
+│   │       │   ├── trim_single_ERR1797970_pass_1.fastq.gz
+│   │       │   ├── trim_single_ERR1797970_pass_2.fastq.gz
+│   │       │   ├── trim_single_ERR1797971_pass_1.fastq.gz
+│   │       │   ├── trim_single_ERR1797971_pass_2.fastq.gz
+│   │       │   └── untrimmed
+│   │       │       ├── ERR1797969_pass_1.fastq.gz
+│   │       │       ├── ERR1797969_pass_2.fastq.gz
+│   │       │       ├── ERR1797970_pass_1.fastq.gz
+│   │       │       ├── ERR1797970_pass_2.fastq.gz
+│   │       │       ├── ERR1797971_pass_1.fastq.gz
+│   │       │       └── ERR1797971_pass_2.fastq.gz
+│   │       ├── Tn-Seq_BHI
+│   │       │   ├── trim_ERR1801012_pass.fastq.gz
+│   │       │   ├── trim_ERR1801013_pass.fastq.gz
+│   │       │   └── trim_ERR1801014_pass.fastq.gz
+│   │       ├── Tn-Seq_HSerum
+│   │       │   ├── trim_ERR1801009_pass.fastq.gz
+│   │       │   ├── trim_ERR1801010_pass.fastq.gz
+│   │       │   └── trim_ERR1801011_pass.fastq.gz
+│   │       └── Tn-Seq_Serum
+│   │           ├── trim_ERR1801006_pass.fastq.gz
+│   │           ├── trim_ERR1801007_pass.fastq.gz
+│   │           └── trim_ERR1801008_pass.fastq.gz
+│   └── trimmed_data
+└── README.md
+
+```
 
 
 ### Workflow flowchart
