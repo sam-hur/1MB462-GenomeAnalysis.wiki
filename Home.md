@@ -16,7 +16,7 @@ Explicitly, the project is aimed towards realizing and re-exploring the work don
 As the project is done in close consideration of the reference study, it is hypothesized that similar determinants are found for growth contribution of *E. faecium* to survive in a relative-oligotrophic environment (i.e., human serum).
 
 ## Study Data
-Study data has been sourced from the publicly-available data of the reference study, and has been made available through the [UPPMAX HPC servers](https://www.uppmax.uu.se/). The majority of the computation performed, and software used, was hosted on this system.
+Study data has been sourced from the publicly-available data of the reference study, and has been made available through the [UPPMAX HPC servers](https://www.uppmax.uu.se/). The majority of the computation performed, and software used, was on this system.
 
 Additionally, the type of data explored includes:
 ```insert table here```
