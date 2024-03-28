@@ -58,10 +58,9 @@ To ensure transparency throughout the workflow of the project over the coming we
 ### Timeline
 The following timeline is proposed to ensure that project targets are met in a timely manner. This timeline may change in the future according to project completion/progress.
 
-```insert timeline table here```
 | Completed | Date | Action | Time Budget | Tools | System |
 |---|---|---|---|---|---|
-|| 2024/03/28 - 2024/04/01 | Pre-planning | 2d | [Microsoft Visio](https://www.microsoft.com/en-us/microsoft-365/visio/flowchart-software) | local |
+|| 2024/03/28 - 2024/04/01 | Pre-planning | 3d | [Microsoft Visio](https://www.microsoft.com/en-us/microsoft-365/visio/flowchart-software) | local |
 || 2024/04/02 - 2024/04/04 | (DNA) Assembly + QC | 3d | Spades, Canu, (QC) Quast, (QC) MUMmerplot | UPPMAX |
 || 2024/04/06 - 2024/04/07 | (DNA) Annotation + QC | 2d | Prokka, eggNOGmapper | UPPMAX |
 || 2024/04/09 | (RNA) Trimming | 1d | Trimmomatic | UPPMAX |
