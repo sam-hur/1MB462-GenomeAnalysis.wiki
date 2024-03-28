@@ -42,7 +42,7 @@ A total list of software used, and their application, can be found below:
 
 # Project Plan
 ---
-### Data Management
+## Data Management
 Efficient management of the available data has been a strong argument towards indexing this course in a way that is manageable in the long run. 
 
 Therefore, while subject to change, the following file structure will be adopted on the UPPMAX servers, which may not necessarily be equally reflected in the github repo (as only relevant code is pushed):
@@ -125,13 +125,13 @@ Therefore, while subject to change, the following file structure will be adopted
 ```
 
 
-### Workflow flowchart
+## Workflow flowchart
 To ensure transparency throughout the workflow of the project over the coming weeks, the following flowchart was drafted (note: this wiki serves as a living documentation of the project and progress therein. As the current iteration is not set in stone, the below workflow may change in future iterations/revisions):
 
 ![Proj_Plan_FlowChart_bg](https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/5ab7f539-8af7-47a0-8827-6e56ad8e8d23)
 
 
-### Timeline
+## Timeline
 The following timeline is proposed to ensure that project targets are met in a timely manner. This timeline may change in the future according to project completion/progress.
 
 | Completed | Date | Action | Time Budget | Tools | System |
