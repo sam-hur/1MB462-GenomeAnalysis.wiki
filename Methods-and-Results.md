@@ -5,7 +5,6 @@
 | [FastQC Documentation](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) | Version| 0.11.9 | 
 |:---:|:---:|:---:|
 
-### Introduction
 When genome data has been extracted and put through a lab for sequencing, the resulting nucleotide basepair reads are available for processing. As part of the preprocessing pipeline, upon receiving this data, we first need to check the quality of the reads in order to infer what preprocessing methods are appropriate to perform. A popular software used for quality control on freshly sequenced (trimmed/untrimmed) data is `FastQC`. By using FastQC, we may input `.bam`, `.sam`, or fastq formats (`.fastq`, `.fq`) in order to retrieve the relevant quality scores for the read.  Moreover, it is able to provide insight into the particular adapters used when working with Illumina reads, which is useful for library selection for the subsequent trimming of these adapters, which itself is commonly the next step in the pipeline process.
 
 ___Results: Initial QC___
@@ -275,7 +274,7 @@ Now that we have annotated our assembly, it was time to map the RNA-seq data to 
 
 
 
-## 10_BWA (Mapping RNA to DNA Assembly)
+## 10_BWA
 ---
 | [BWA documentation](http://bio-bwa.sourceforge.net/bwa.shtml) | Version | 0.7.18 | 
 |:---:|:---:|:---:|
@@ -329,10 +328,81 @@ This script explores the following workflow:
 | [HtSeq documentation](https://htseq.readthedocs.io/en/release_0.9.1/count.html#count) | Version | 2.0.2 | 
 |:---:|:---:|:---:|
 
+HtSeq is a package in Python package containing the utility script `htseq-count`, which - as the name suggests - counts feature data in annotated reads. This data, subsequently, can be used in performing differential gene expression using R.
+
+The following script snippet shows the execution logic used to invoke the `htseq-count` algorithm. 
+For more context regarding the loop condition, it might be useful to review the previously discussed [BWA](#10_BWA) Section.
+```
+mkdir -p $out/read_counts/ht_seq2
+prokka=$out/annotations/Prokka/flye/prokka_flye.gff
+
+for f in $out/mapping/bwa/*.sorted.bam; do
+	filename=$(echo $(basename $f) | cut -d'.' -f1)
+	htseq-count -r pos -s no -t CDS --idattr=ID $f <(sed '/^##FASTA/Q' $prokka) >  "$out/read_counts/ht_seq2/${filename}_readcount.out"
+done
+```
+
+where:
+- `-r pos`- Per the documentation linked above, "*for paired-end data, the alignment have to be sorted either by read name or by alignment position. If your data is not sorted, use the samtools sort function of samtools to sort it. Use this option, with name or pos for <order> to indicate how the input data has been sorted.*"
+- `-s no` - Whether or not the input data is from a strand-specific assay
+- `-t CDS` - the feature type found in the feature file (`.gft` | `.gff`). This could be exon, gene, or in our case, Coding DNA sequence (CDS) - as confirmed by the feature file generated from `Prokka`.
+- `--idattr=ID` - the ID key attribute, which may vary between softwares and the nature of the data. For our bacterial data, it was ID.
+- `$f` - the input file path
+- `<(sed '/^##FASTA/Q' $prokka)` - Our annotation file to be positioned at `<`. Before using this as input, we remove the FASTA header info programmatically from our `Prokka` annotation to ensure compatibility with invoking the software. Keeping it in will result in an error.
+- `> ...` - writes the output to the specified path
+
 ## 12_BUSCO(QC for Assembly + Annotation)
 ---
 | [BUSCO documentation](https://busco.ezlab.org/busco_userguide.html) | Version | 5.5.0 | 
 |:---:|:---:|:---:|
+
+Admittingly, this was more of an afterthought as I was not yet aware of the BUSCO software, which can be used as a quality control measure for the assembly and annotation. These have been individually revised in previous steps, but BUSCO provides an additional supportive layer to assess the quality of the previous upstream jobs. Both assemblies (`SPAdes` and `Flye`), as well as the reference genome, were considered for this software. However, since the `Flye` proved to be a better assembly (See [the previous MUMmer Section](#07_MUMmerplot (+ Synteny comparison))), discussion will be limited to this assembler and the `Prokka` annotation of it.
+
+```
+run_busco () {
+    mode="${3:-genome}"
+    busco -i $1 -o $2 -l $BUSCO_LINEAGE_SETS/bacteria -m $mode -c $t \
+    --out_path $out/busco \
+    --download_path $out/busco \
+    --force
+}
+
+# ---- Flye
+prefix=flye.busco
+run_busco $assembly $prefix
+cp -r $out/busco/$prefix $out/assemblies_QC
+
+# ---- Prokka
+prefix=prokka.flye.busco
+run_busco $out/annotations/Prokka/flye/prokka.flye.faa $prefix proteins  # note that $1 is the amino acid `.faa` file.
+cp -r $out/busco/$prefix $out/annotations_QC
+```
+
+There are a few things to unpack here, as I decided to wrap the main BUSCO execution in a function for simplified invocation of the algorithm, as there was a high degree of repeatability in making multiple calls. This way, $3 (the third argument passed in the functional call) was defaulted to `genome` when not provided (null), otherwise the provided alternative would be substituted (i.e., during the annotation call). 
+
+For the `busco` invocation:
+- `-i` - input file
+- `-o` - output prefix to be prepended to each output file
+- `-l` - What lineage database to use
+- `-m` - specifies the mode to use at runtime
+- `-c` - the number of cores on which to distribute the workload
+- `--out_path` - the output directory to write the files to \
+- `--download_path` - sets the directory for downloading BUSCO datasets \
+- `--force` - force the run and override existing files, if required.
+
+Since the function call was aimed at re-usability, a move of all BUSCO related outputs is scripted following each call to the custom function to ensure that the return files are placed in the desired output directory.
+
+Output for BUSCO:
+<table style="border-collapse: collapse; border: none;">
+  <tr>
+    <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/e9c4968c-8645-485e-aff5-1eabd2e1ff4a">
+<td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/acecf6f9-8b9c-4f53-90e0-1723f646e687">
+  </tr>
+<tr>
+<td style="border:none;" colspan="2"> Figure 7: BUSCO scores for the `Flye` Assembly (left), performed using the `genome` mode. Additionally presented are the `Prokka` annotation quality report (right), which was performed using the `protein` mode. 
+</tr>
+</table>
+
 
 ## 13_DESeq2 (Differential Gene Expression)
 ---
