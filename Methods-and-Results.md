@@ -15,10 +15,10 @@ The initial QC revealed a high quality read on both ends of the Illumina paired 
 
 <table style="border-collapse: collapse; border: none;">
   <tr>
-    <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/167ff9b8-d821-427b-a280-3efa6730b1ad" width="200" height="300">
+    <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/167ff9b8-d821-427b-a280-3efa6730b1ad" width="200" height="300"> <br />
 Figure 1a: Test summary results for FastQC for the Illumina Reads (Pre-Trim), indicating high quality reads.
 </td>
-    <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/95bf28cd-7851-4a6c-8c39-e6b6ea41b3de" width="200" height="300"/>
+    <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/95bf28cd-7851-4a6c-8c39-e6b6ea41b3de" width="200" height="300"/> <br />
 Figure 1b: Test summary results for FastQC for the PacBio Reads, indicating multiple failed regions within the subreads.
 </td>
   </tr>
@@ -30,7 +30,7 @@ Figure 1b: Test summary results for FastQC for the PacBio Reads, indicating mult
 Figure 2a: Quality scores for FastQC for the Illumina Reads (Pre-Trim), indicating high quality reads.
 </td>
     <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/6b14ac38-8efd-4257-8653-7355fd68876a">
-Figure 2b: Quality scores for FastQC for the PacBio Reads (Pre-Trim), indicating low quality subreads.
+Figure 2b: Quality scores for FastQC for the PacBio Reads, indicating low quality subreads.
 </td>
   </tr>
 </table>
@@ -80,8 +80,15 @@ In addition to providing a trimmed output, the use of `trimmomatic` helps inform
 ---
 Following the same logic as previously mentioned, we can use `FastQC` for a comparative view on the descriptive differences between pre-trimmed and the now-trimmed data quality. By removing low-quality bases and regions, the overall quality of the read improves, which can lead to better downstream analysis results. Per the images below, trimming resulted in a noticeable improvement on the quality of our Illumina reads.
 
-Pre: <Img>
-Post: <Img>
+<table style="border-collapse: collapse; border: none;">
+  <tr>
+    <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/27a9d0af-5775-4bc9-9ed1-9c8453f13b13">
+<td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/1c72f0c9-4b3d-48be-a444-a8d132e551b4">
+  </tr>
+<tr>
+<td style="border:none;" colspan="2"> Figure 3a: example of paired (left) and unpaired (right) results on one of the Illumina reads after trimmomatic. See Figure 2a for comparison.
+</tr>
+</table>
 
 ## 03_MultiQC
 ---
@@ -91,7 +98,8 @@ Post: <Img>
 
 MultiQC is a tool used to aggregate all quality reports into a single interface for a centralized overview, including access to all of the relevant report of the QC software(s) used (i.e., `FastQC` in our case). The figure below depicts the interface, and while this interface offers us an alternative insight and provides an easy point for comparative analysis of the QC of the different reads, it does not in itself add additional functionality beyond this.
 
-<img: multiqc interface>
+![image](https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/571cad3f-b62c-4f08-9abe-da40180c642d)
+Figure 4: A screenshot of the landing page of the MultiQC web interface, which acts as an aggregate to combine other QC reports into a singular access point. 
 
 
 # Assembly
@@ -122,6 +130,13 @@ flye --threads $t --nano-raw $in/Nanopore/* --out-dir $out/np
 flye --threads $t --pacbio-raw $in/PacBio/* --nano-raw $in/Nanopore/* --out-dir $out 
 ```
 
+The outputs of this assembler contain several files and folders pertaining to the assembly, most notable among them:
+- `assembly.fasta` is the actualized assembly for the bacterial genome, and includes the nucleotide sequence information pertaining to its contigs.
+- `assembly_graph.gfa` shows the features for the assembler, and can be visualized using tools such as `Bandage`
+- `assembly_info.txt` is a file that provides information on the contigs using a tab delimited dataset in text format.
+- `flye.log` text file provides a rundown of the execution flow and insight into the assembly statistics.
+- `params.json` contains information on parameter-specific values used during the assembly run.
+
 
 ### 05_SPAdes
 ---
@@ -141,7 +156,7 @@ Where:
 - `-o` is the output directory
 - `rm` is a follow up command that removes the zipped PacBio file, as we will not need it for further downstream analysis and still retain access to the original PacBio reads used previously.
 
-<What does it output>
+Similar to Flye, it outputs a dense file tree with comparable files such as including graphs (e.g., `assembly_graph.fastg`, `assembly_graph_after_simplification.gfa` and `assembly_graph_with_scaffolds.gfa`). Here, the `contigs.fasta` provides us with our assembled genome and information related to the individual contigs in FASTA format. We also obtain information on the contig paths, where each contig has been considered a node in a network, and like Flye there is a `params.txt` folder specifying the execution parameters.
 
 
 ### 06_QUAST (Quality Assessment Tool for Genome Assemblies)
@@ -149,7 +164,10 @@ Where:
 | [QUAST documentation](https://sourceforge.net/projects/quast/) | Version | 5.0.2 | 
 |:---:|:---:|:---:|
 
+As implied by the name, `QUAST` is a software targeted towards quality assessment for genome assemblies. It provides a visual interface through means of a basic report (see Figure 5 below) and further insight through the icarus contig browser.
 
+<img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/a845cb20-54bf-4022-a94a-bb8ab6c47299" width="200" height="300"/> <br />
+Figure 5: A snapshot of the basic report from QUAST.
 
 
 ### 07_MUMmerplot (Assembly QC #2 & Synteny comparison)
