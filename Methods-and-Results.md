@@ -201,26 +201,128 @@ Per the above code snippets, the output plot is painted in PNG format, and can b
 <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/3764ee3a-0aec-4076-873a-36551e704759">
   </tr>
 <tr>
-<td style="border:none;" colspan="2"> Figure 6: example of the Flye assembly (left) and the SPAdes assembly (right) mapped against the NCBI reference genome. The length of alignment of the dotplot between the two genomes shows areas of inverted reads (negative slope) or identical reads (positive slope). As can be seen from the diagrams, the Flye assembly provides a much higher quality assembly that's truer to the reference genome, and shows large regions of synteny between both assembled genomes. The SPAdes assembly was considered too sparse to perform reliable annotation on.
+<td style="border:none;" colspan="2"> Figure 6: example of the Flye assembly (left) and the SPAdes assembly (right) mapped against the NCBI reference genome. The length of alignment of the dotplot between the two genomes shows areas of inverted reads (negative slope) or identical reads (positive slope). As can be seen from the diagrams, the Flye assembly provides a much higher quality assembly that's truer to the reference genome, and shows large regions of synteny between both assembled genomes. The SPAdes assembly was considered too sparse to perform reliable annotation on, so only the Flye assembly was considered for further downstream analysis.
 </tr>
 </table>
 
 
+# Annotation
+Now that an assembly has been selected for, and its quality assessed to be satisfactory, we move on to Annotation. The annotation step is a pivotal moment within the genome analysis roadmap, where we at last may view each contig within the assembly to associate genes within it, as well as their locations. It also provides insight for other features, such as other coding elements.
 
-## 08_Prokka (Annotation)
+For annotation, `Prokka` was mainly used, although annotation was also performed using `eggNOG-mapper` as a supporting tool. 
+
+## 08_Prokka
 ---
 | [Prokka documentation](https://github.com/tseemann/prokka#invoking-prokka) | Version | 1.45-5b58020 | 
 |:---:|:---:|:---:|
+
+Prokka is an extremely efficient annotation tool for identifying e.g., genes in bacterial, archaeal and viral genomes.
+
+The following commands were supplied in obtaining a working annotation from `Prokka`:
+
+```
+prefix1=prokka.flye
+out=$out/annotations/Prokka
+mkdir $out/flye
+
+# Flye assembly
+prokka --force --outdir $out/flye --prefix $prefix1 \
+    --usegenus --genus Enterococcus --species faecium \
+    --kingdom Bacteria --gram pos --strain E745 \
+    $assembly
+```
+
+where:
+- `--force` ensures that existing files are overwritten upon re-run.
+- `--outdir` specifies the output directory
+- `--prefix` specifies the prefix prepended onto each output file
+- `--usegenus` tells the software to perform annotation on the genus level
+- `--genus` flags the genus to which the genome belongs, and is a prerequisite for the previous flag.
+- `--kingdom` ensures that the correct library is used for annotation
+- `--gram` specifies whether the input bacterial genome is gram positive or gram negative. 
+- `--strain` provides context for annotating according to the specific bacterial strain under investigation. 
+- `$assembly` refers to the path for our chosen assembly (`Flye`)
 
 ## 09_eggNOG-mapper (Annotation 2)
 ---
 | [eggNOG-mapper documentation](https://github.com/eggnogdb/eggnog-mapper/wiki/) | Version | 2.1.9 | 
 |:---:|:---:|:---:|
 
+The eggNOG-mapper is self-described as a fast genome-wide functional annotation tool through orthology assignment on its own database, although it's worth noting that runtime with this software was inferior to `Prokka` for the bacterial genome under investigation.
+
+```
+prefix1=eggNOG.flye
+out=$out/annotations/eggNOG-mapper
+mkdir $out/spades $out/flye
+
+emapper.py \
+    -i $assembly \
+    --override \
+    --itype genome \
+    -o $prefix1
+    --output_dir $out \
+```
+
+where: 
+- `-i` is the input flag, which specifies the assembly
+- `--override` specifies that new files should overwrite existing files, rather than throw an error
+- `--itype` speficies the type of annotation to use (e.g., protein, genome)
+- `-o` is simply the output flag, which perhaps confusingly accepts a prefix to prepend generated files with.
+- `--output_dir` specifies the directory to write files to
+
+# Mapping
+Now that we have annotated our assembly, it was time to map the RNA-seq data to the assembled genome (via `Flye`) for eventual differential gene expression analysis.
+
+
+
 ## 10_BWA (Mapping RNA to DNA Assembly)
 ---
 | [BWA documentation](http://bio-bwa.sourceforge.net/bwa.shtml) | Version | 0.7.18 | 
 |:---:|:---:|:---:|
+
+Mapping of the RNA-seq data onto the assembly was done exclusively using the Burrows-Wheeler Aligner (`bwa`). This package consists of three algorithm, although the `BWA-MEM` was the algorithm employed as it is newer and has thus become the recommended go-to. Using this package required some previous file handling, and some additional steps considered. The below script was used to successfully run the software.
+
+```
+RNA_base=$base_dir/raw_data/transcriptomics_data
+rna_refBH=${RNA_base}/RNA-seq_BH
+rna_refSerum=${RNA_base}/RNA-seq_Serum/*.fastq.gz
+out=$target_dir
+
+
+declare -A RNA_ids  # id of sample pairs e.g., trim_paired_ERR1797971_pass_1 + trim_paired_ERR1797971_pass_2
+
+RNA_cats=("RNA-Seq_BH" "RNA-Seq_Serum")
+for f in "${RNA_cats[@]}"; do
+	files=$(ls $RNA_base/$f/trim_paired_*_pass_*.fastq.gz | sort)
+
+	for file in $files; do
+		err_id=$(basename "$file" | grep -oE 'ERR[0-9]+')
+		RNA_ids["$err_id"]+=" $file"  # space adds a seperator
+	done
+done
+
+bwa index $assembly  # create db
+for key in "${!RNA_ids[@]}"; do  # for each key:value(filepaths) pair do:
+	values="${RNA_ids[$key]}"
+	prefix="$(basename $(dirname $values[0]))_$key.mapped"
+	echo $prefix
+
+	bwa mem -t $t $assembly $values > $SNIC_TMP/$prefix.sam
+	samtools view -bS $SNIC_TMP/$prefix.sam -bo $SNIC_TMP/$prefix.bam
+	samtools sort $SNIC_TMP/$prefix.bam -o $out/$prefix.sorted.bam
+	samtools index $out/$prefix.sorted.bam -o $out/$prefix.sorted.bam.bai
+done
+```
+
+This script explores the following workflow:
+1. Each RNA file is handled into a list of key:value pairs, where the key is their ERR id, and the value is the corresponding filepath. This helps ensure we're going to be aligning the RNA-seq data of each sample programmatically. 
+2. A FM-indexed database has to be created (`bwa index $assembly`) using the reference genome (our assembly)
+3. Next, the -MEM algorithm is invoked using the `mem` command, and the two are aligned. Outputs of this file are directed using the `>` key. Because these are in `.sam` format, and large, they are written to a temporary file to prevent clutter on our workspace.  Additionally, the `-t` flag represents the total threadcount/number of cores.
+4. `samtools` is used to convert `.sam` to the binary equivelant `.bam`, conserving greatly on space.
+5. `samtools` is then used to sort the `.bam` files. These are saved locally within the workspace, as they are now sufficiently small in filesize not to cause any concern.
+6. `samtools` is also used to provide a complimentary index for the `.bam` outputs, which have the `.bai` suffix concatenated to them for recognition by `HtSeq` in later analysis. These, too, are stored within the workspace at the same level as the previous `.bam` files created in step 5.
+
+
 
 ## 11_HtSeq (Read counts)
 ---
