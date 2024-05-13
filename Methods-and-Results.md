@@ -8,6 +8,34 @@
 ### Introduction
 When genome data has been extracted and put through a lab for sequencing, the resulting nucleotide basepair reads are available for processing. As part of the preprocessing pipeline, upon receiving this data, we first need to check the quality of the reads in order to infer what preprocessing methods are appropriate to perform. A popular software used for quality control on freshly sequenced (trimmed/untrimmed) data is `FastQC`. By using FastQC, we may input `.bam`, `.sam`, or fastq formats (`.fastq`, `.fq`) in order to retrieve the relevant quality scores for the read.  Moreover, it is able to provide insight into the particular adapters used when working with Illumina reads, which is useful for library selection for the subsequent trimming of these adapters, which itself is commonly the next step in the pipeline process.
 
+___Results: Initial QC___
+The initial QC revealed a high quality read on both ends of the Illumina paired sequences, where it passed all the descriptive tests from the software. However, PacBio reads showed a lower overall quality in their reads (see Figure 1b below)
+
+
+
+<table style="border-collapse: collapse; border: none;">
+  <tr>
+    <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/167ff9b8-d821-427b-a280-3efa6730b1ad" width="200" height="300">
+Figure 1a: Test summary results for FastQC for the Illumina Reads (Pre-Trim), indicating high quality reads.
+</td>
+    <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/95bf28cd-7851-4a6c-8c39-e6b6ea41b3de" width="200" height="300"/>
+Figure 1b: Test summary results for FastQC for the PacBio Reads, indicating multiple failed regions within the subreads.
+</td>
+  </tr>
+</table>
+
+<table style="border-collapse: collapse; border: none;">
+  <tr>
+    <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/55cf2fd0-9237-4091-9bd5-281c9332b3b8">
+Figure 2a: Quality scores for FastQC for the Illumina Reads (Pre-Trim), indicating high quality reads.
+</td>
+    <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/6b14ac38-8efd-4257-8653-7355fd68876a">
+Figure 2b: Quality scores for FastQC for the PacBio Reads (Pre-Trim), indicating low quality subreads.
+</td>
+  </tr>
+</table>
+
+
 
 
 ## 01_Trimmomatic
@@ -18,24 +46,32 @@ When genome data has been extracted and put through a lab for sequencing, the re
 `Trimmomatic` is a tool used for preprocessing the resulting reads from Illumina Next-Generation Sequencing (NGS) data. The following script was ran to perform trimming on the genomics data of the Illumina reads.
 
 ```
+Il1=$illumina_base/"E745-1.L500_SZAXPI015146-56_1_clean.fq.gz"
+Il2=$illumina_base/"E745-1.L500_SZAXPI015146-56_2_clean.fq.gz"
+
+P1="$out/trimmed_data/Illumina_trimmed_1P.fq"
+U1="$out/trimmed_data/Illumina_trimmed_1U.fq"
+P2="$out/trimmed_data/Illumina_trimmed_2P.fq"
+U2="$out/trimmed_data/Illumina_trimmed_2U.fq"
+
 java -jar $TRIMMOMATIC_ROOT/trimmomatic.jar \
-PE -threads 2 -phred64 \
--trimlog ./logs/trimmomatic_logs.txt \
--basein $illumina_base \
--baseout $base_dir/trimmed_data/Illumina_1_trimmed.fq.gz \
-ILLUMINACLIP:$TRIMMOMATIC_HOME/adapters/TruSeq3-PE.fa:2:30:10 \  # no illumina adapters in sequence found, so this doesn't do anything
-SLIDINGWINDOW:5:20:10 \
+PE -threads 2 -phred64 $Il1 $Il2 $P1 $U1 $P2 $U2 \
+ILLUMINACLIP:"$TRIMMOMATIC_HOME/adapters/TruSeq3-PE.fa":2:30:10 \
+LEADING:3 SLIDINGWINDOW:5:20 MINLEN:36 \
+> $out/trimmed_data/log.out
+
 ```
+
 
 The table below showcases the common paremeter fields and their respective descriptions used in running this software.
 - `-phred64`: Convert quality scores to Phred-64
 - `PE`: Specifies that our reads are paired-end reads
-- `-basein` and `-baseout` specify the locations at which the files will be read from and to, with the software automatically identifying the trend in filenaming and adjusting its outputs accordingly. (i.e., it will identify `*_1_*` in the filename as the read and programmatically process files with a similar name handle, but where this identifier is incremented to `*_2_*`, `*_3_*`, etc...)
+- `Il1` and `Il2` are input files
+- `P1`, `U1`, `P2` and `U2` are the output files
 - `ILLUMINACLIP`: Cut adapter and other illumina-specific sequences from the read.
-    - the `TruSeq3` adapter was used with the paired-end configuration using a `2:3:10` parameter. These values represent the seed mismatches allowed, palindrome clip threshold, and simple clip threshold, respectively.
-- `SLIDINGWINDOW`: Performs a sliding window trimming approach. It starts
-scanning at the 5‟ end and clips the read once the average quality within the window
-falls below a threshold.
+    - the `TruSeq3` adapter was used with the paired-end configuration using a `2:3:10` parameter. These values represent the seed mismatches allowed, palindrome clip threshold, and simple clip threshold, respectively. However, because Illumina sequences did not have adapters and came pre-trimmed.
+- `SLIDINGWINDOW:5:20` performs sliding window trimming, trimming bases if the average quality within a window of 5 bases falls below 20.
+- `MINLEN:36` specifies the minimum length a read must have after trimming to be retained.
 
 In addition to providing a trimmed output, the use of `trimmomatic` helps inform us of the total loss of reads or the survival rate post-trim.
 
