@@ -86,7 +86,7 @@ Following the same logic as previously mentioned, we can use `FastQC` for a comp
 <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/1c72f0c9-4b3d-48be-a444-a8d132e551b4">
   </tr>
 <tr>
-<td style="border:none;" colspan="2"> Figure 3a: example of paired (left) and unpaired (right) results on one of the Illumina reads after trimmomatic. See Figure 2a for comparison.
+<td style="border:none;" colspan="2"> Figure 3: example of paired (left) and unpaired (right) results on one of the Illumina reads after trimmomatic. See Figure 2a for comparison.
 </tr>
 </table>
 
@@ -170,10 +170,41 @@ As implied by the name, `QUAST` is a software targeted towards quality assessmen
 Figure 5: A snapshot of the basic report from QUAST.
 
 
-### 07_MUMmerplot (Assembly QC #2 & Synteny comparison)
+### 07_MUMmerplot (+ Synteny comparison)
 ---
 | [MUMmer documentation](https://sourceforge.net/projects/mummer/) | Version | 4.0.0rc1 | 
 |:---:|:---:|:---:|
+
+`MUMmer`, and by extension its utility script, `MUMmerplot`, provide a dual benefit in that is a useful tool for performing QC on a completed assembly, but also helps show synteny between the assembly and a reference genome. `MUMmerplot` is a dot plot of the alignment between the assembled genome and that of a reference genome, and is ran on the output of running the `nucmer` script. To this end, we obtained both a reference genome from the NCBI database and GenBank, although only the former was used for downstream analysis. The below shows the command script used in running the module.
+
+Performed on the `Flye` assembly:
+```
+nucmer -p $out/nucmer.flye $ref1 $assembly
+delta-filter -1 $out/nucmer.flye.delta > $out/filtered_alignments.flye.delta
+mummerplot --png -p mummerplot.flye $out/filtered_alignments.flye.delta 
+mv mummerplot.* $out
+```
+
+Performed on the `SPAdes` assembly:
+```
+nucmer -p $out/nucmer.spades $ref1 $assembly2
+delta-filter -1 $out/nucmer.spades.delta > $out/filtered_alignments.spades.delta
+mummerplot --png -p mummerplot.spades $out/filtered_alignments.spades.delta 
+mv mummerplot.* $out
+```
+
+Per the above code snippets, the output plot is painted in PNG format, and can be observed in Figure 6. In Figure 6, it is apparent that Flye has provided a higher quality assembly. Whilst additional parameter tuning and assembly optimization (e.g., via tools such as `Pilon`) could have made SPAdes a much stronger assembly model, these steps were not pursued within the timeframe of the project, and therefore later downstream analysis is done using the Flye assembly.
+
+<table style="border-collapse: collapse; border: none;">
+  <tr>
+    <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/f51ee566-7f38-4294-9ac1-c0c1c2c5adc8">
+<td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/3764ee3a-0aec-4076-873a-36551e704759">
+  </tr>
+<tr>
+<td style="border:none;" colspan="2"> Figure 6: example of the Flye assembly (left) and the SPAdes assembly (right) mapped against the NCBI reference genome. The length of alignment of the dotplot between the two genomes shows areas of inverted reads (negative slope) or identical reads (positive slope). As can be seen from the diagrams, the Flye assembly provides a much higher quality assembly that's truer to the reference genome, and shows large regions of synteny between both assembled genomes. The SPAdes assembly was considered too sparse to perform reliable annotation on.
+</tr>
+</table>
+
 
 
 ## 08_Prokka (Annotation)
