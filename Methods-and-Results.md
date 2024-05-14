@@ -14,10 +14,10 @@ The initial QC revealed a high quality read on both ends of the Illumina paired 
 
 <table style="border-collapse: collapse; border: none;">
   <tr>
-    <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/167ff9b8-d821-427b-a280-3efa6730b1ad" width="200" height="300"> <br />
+    <td style="border: none;" align="center"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/167ff9b8-d821-427b-a280-3efa6730b1ad" width="200" height="300"> <br />
 Figure 1a: Test summary results for FastQC for the Illumina Reads (Pre-Trim), indicating high quality reads.
 </td>
-    <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/95bf28cd-7851-4a6c-8c39-e6b6ea41b3de" width="200" height="300"/> <br />
+    <td style="border: none;" align="center"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/95bf28cd-7851-4a6c-8c39-e6b6ea41b3de" width="200" height="300"/> <br />
 Figure 1b: Test summary results for FastQC for the PacBio Reads, indicating multiple failed regions within the subreads.
 </td>
   </tr>
