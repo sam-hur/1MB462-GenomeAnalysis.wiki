@@ -81,13 +81,24 @@ Following the same logic as previously mentioned, we can use `FastQC` for a comp
 
 <table style="border-collapse: collapse; border: none;">
   <tr>
-    <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/27a9d0af-5775-4bc9-9ed1-9c8453f13b13">
-<td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/1c72f0c9-4b3d-48be-a444-a8d132e551b4">
+    <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/00f16722-1e91-4a73-8383-88b7141c6fd5">
+<td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/93dcbf59-e0cf-4ad3-a550-7fc11d84b501">
   </tr>
 <tr>
-<td style="border:none;" colspan="2"> Figure 3: example of paired (left) and unpaired (right) results on one of the Illumina reads after trimmomatic. See Figure 2a for comparison.
+<td style="border:none;" colspan="2"> Figure 3a: example of paired (left) and unpaired (right) results on one of the Illumina reads after trimmomatic.
 </tr>
 </table>
+
+<table style="border-collapse: collapse; border: none;">
+  <tr>
+    <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/55cf2fd0-9237-4091-9bd5-281c9332b3b8">
+    <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/00f16722-1e91-4a73-8383-88b7141c6fd5">
+  </tr>
+<tr>
+<td style="border:none;" colspan="2"> Figure 3b: Comparison of the pre-trimmed Illumina data per Figure 2a (left) and the paired trimmed data (right).
+</tr>
+</table>
+
 
 ## 03_MultiQC
 ---
@@ -409,4 +420,24 @@ Output for BUSCO:
 | [DESeq2 documentation](https://bioc.ism.ac.jp/packages/2.14/bioc/vignettes/DESeq2/inst/doc/beginner.pdf) | Version | 1.44.0 | 
 |:---:|:---:|:---:|
 
+`DESeq2` is a descriptive statistical package for plotting and assessing differential gene expressions (DGEs) and the quality, thereby facilitating further independent downstream analysis from its outputs. A complete, descriptive walk-through tutorial is provided in the documentation found above, so discussion here will be limited to the results of the analysis. A heatmap (using `pheatmap`) can be viewed in Figure 8 below or you may turn to Table 1 for information on the matching genes. 
+
+Output for BUSCO:
+<table style="border-collapse: collapse; border: none;">
+  <tr>
+     <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/93263d93-4fb4-4221-a059-7c4658f86c9d">
+     <br />
+     Figure 8. A heatmap showcasing the significant (`padj < 0.01`) differential expression genes, denoted by their Prokka ID (as indicated by the `INEALPGP_*` labels).
+  </tr>
+</table>
+
+
+
+| | Prokka ID | Gene ID | Gene Description | 
+|:---:|:---:|:---:|:---|
+|    |    |    |    |
+|    |    |    |    |
+|    |    |    |    |
+|    |    |    |    |
+|    |    |    |    |
 
