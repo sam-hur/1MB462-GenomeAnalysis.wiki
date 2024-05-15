@@ -432,7 +432,7 @@ Output for BUSCO:
 </table>
 
 
-
+Table 1: An overview of the top 20 DEGs, their database (per the Prokka annotation), and their function.
 | | Prokka ID | Gene ID | Gene Description | 
 |:---:|:---:|:---|:---|
 |  1  |  INEALPGP_00450  |  [`YP_005354211`](https://www.ncbi.nlm.nih.gov/protein/YP_005354211.1?report=genpept) (RefSeq) | Integrase  |
