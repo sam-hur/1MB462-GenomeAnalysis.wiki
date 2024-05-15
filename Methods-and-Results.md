@@ -95,7 +95,7 @@ Following the same logic as previously mentioned, we can use `FastQC` for a comp
     <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/00f16722-1e91-4a73-8383-88b7141c6fd5">
   </tr>
 <tr>
-<td style="border:none;" colspan="2"> Figure 3b: Comparison of the pre-trimmed Illumina data per Figure 2a (left) and the paired trimmed data (right).
+<td style="border:none;" colspan="2"> Figure 3b: Comparison of the pre-trimmed Illumina data per Figure 2a (left) and the paired trimmed data (right), showing a marginal improvement to sequence quality after trimming. This is because the Illumina data was already preprocessed, its adapters having been removed before starting this project.
 </tr>
 </table>
 
@@ -434,10 +434,24 @@ Output for BUSCO:
 
 
 | | Prokka ID | Gene ID | Gene Description | 
-|:---:|:---:|:---:|:---|
-|    |    |    |    |
-|    |    |    |    |
-|    |    |    |    |
-|    |    |    |    |
-|    |    |    |    |
-
+|:---:|:---:|:---|:---|
+|  1  |  INEALPGP_00450  |  [`YP_005354211`](https://www.ncbi.nlm.nih.gov/protein/YP_005354211.1?report=genpept) (RefSeq) | Integrase  |
+|  2  |  INEALPGP_02872  |  [`YP_005353783.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353783.1?report=genpept) (RefSeq) |  ISEfa7, transposase  |
+|  3  |  INEALPGP_02670  |  NA  | Hypothetical protein |
+|  4  |  INEALPGP_00651  |  NA  | Hypothetical protein |
+|  5  |  INEALPGP_02267  |  [`YP_005354692.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354692.1?report=genpept) (RefSeq) | ISL3 family transposase  |
+|  6  |  INEALPGP_01703  |  [`YP_005355864.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355864.1?report=genpept) (RefSeq) |  major facilitator superfamily transporter  |
+|  7  |  INEALPGP_02674  |  [`YP_005354703.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354703.1?report=genpept) (RefSeq) | iron-containing alcohol dehydrogenase   |
+|  8  |  INEALPGP_01054  | [`YP_005355420.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355420.1?report=genpept) (RefSeq) | ISEfa8, transposase |
+|  9  |  INEALPGP_01621  |  NA  | Hypothetical protein |
+|  10  |  INEALPGP_00249  |  [`IS6770`](https://isfinder.biotoul.fr/scripts/ficheIS.php?name=IS6770) (ISfinder)  | IS30 family transposase |
+|  11  |  INEALPGP_03032  | [`YP_005355059.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355059.1?report=genpept) (RefSeq) | HNH endonuclease domain protein |
+|  12  |  INEALPGP_01344  | [`YP_005354348.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354348.1) (RefSeq) | ISEf1, transposase |
+|  13  |  INEALPGP_02991  | [`YP_005355025.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355025.1?report=genpept) (RefSeq) | Helix-turn-helix domain protein |
+|  14  |  INEALPGP_01450  | [`YP_005355093.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355093.1?report=genpept) (RefSeq)  |  ISL3 family transposase  |
+|  15  |  INEALPGP_01123  | [`YP_005355337.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355337.1?report=genpept) (RefSeq)  |  phage terminase small subunit  |
+|  16  |  INEALPGP_02213  | [`YP_005353513.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353513.1?report=genpept) (RefSeq)   |  Integrase  |
+|  17  |  INEALPGP_02701  | [`YP_005353513.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353513.1?report=genpept) (RefSeq)   |  Integrase  |
+|  18  |  INEALPGP_02877  | [`YP_005353414.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353414.1?report=genpept) (RefSeq) |  ISEnfa3, transposase  |
+|  19  |  INEALPGP_00451  | [`P54537`](https://www.uniprot.org/uniprotkb/P54537/entry) (UniProtKB) | Arginine transport ATP-binding protein ArtM |
+|  20  |  INEALPGP_02671  | [`YP_005354700.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354700.1?report=genpept) (RefSeq)   | PTS system, mannose/fructose/sorbose-specific IIB component  |
