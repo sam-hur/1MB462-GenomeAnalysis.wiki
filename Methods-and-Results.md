@@ -440,10 +440,10 @@ Output for BUSCO:
 | 5 | INEALPGP_02133 | [`RefSeq:YP_005354525.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354525.1?report=genpept) | acyl carrier protein | 
 | 6 | INEALPGP_02134 | [`RefSeq:YP_005354524.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354524.1?report=genpept) | Malonyl CoA-acyl carrier protein transacylase  | 
 | 7 | INEALPGP_02135 | [`RefSeq:YP_005354523.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354523.1?report=genpept) | 3-oxoacyl-ACP reductase  | 
-| 8 | INEALPGP_02136 | [`RefSeq:YP_005354522.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354522.1?report=genpept) |   | 
-| 9 | INEALPGP_02137 | [`RefSeq:YP_005354521.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354521.1?report=genpept) |   | 
-| 10 | INEALPGP_02138 | [`RefSeq:YP_005354520.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354520.1?report=genpept) |   | 
-| 11 | INEALPGP_02139 | [`RefSeq:YP_005354519.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354519.1?report=genpept) |   | 
+| 8 | INEALPGP_02136 | [`RefSeq:YP_005354522.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354522.1?report=genpept) | beta-ketoacyl-acyl-carrier-protein synthase II | 
+| 9 | INEALPGP_02137 | [`RefSeq:YP_005354521.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354521.1?report=genpept) | acetyl-CoA carboxylase, biotin carboxyl carrier protein  | 
+| 10 | INEALPGP_02138 | [`RefSeq:YP_005354520.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354520.1?report=genpept) | (3R)-hydroxymyristoyl-[acyl carrier protein] dehydratase  | 
+| 11 | INEALPGP_02139 | [`RefSeq:YP_005354519.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354519.1?report=genpept) | acetyl-CoA carboxylase, biotin carboxylase subunit | 
 | 12 | INEALPGP_02140 | [`RefSeq:YP_005354518.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354518.1?report=genpept) |   | 
 | 13 | INEALPGP_02141 | [`RefSeq:YP_005354517.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354517.1?report=genpept) |   | 
 | 14 | INEALPGP_02382 | [`RefSeq:YP_005354315.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354315.1?report=genpept) |   | 
