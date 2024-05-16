@@ -430,37 +430,37 @@ Output for BUSCO:
   </tr>
 </table>
 
-
-|  | Prokka ID | Gene ID | Description | 
-|:---:|:---:|:---|:---|
-| 1 | INEALPGP_00539 | [`RefSeq:YP_005353686.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353686.1?report=genpept) | sodium/galactoside symporter  | 
-| 2 | INEALPGP_00657 | [`RefSeq:YP_005353809.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353809.1?report=genpept) | putative lysine decarboxylase  | 
-| 3 | INEALPGP_00986 | [`RefSeq:YP_005355483.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355483.1?report=genpept) | oligopeptide ABC superfamily ATP binding cassette transporter, binding protein | 
-| 4 | INEALPGP_00988 | [`RefSeq:YP_005355481.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355481.1?report=genpept) | oligopeptide ABC superfamily ATP binding cassette transporter, membrane protein | 
-| 5 | INEALPGP_02133 | [`RefSeq:YP_005354525.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354525.1?report=genpept) | acyl carrier protein | 
-| 6 | INEALPGP_02134 | [`RefSeq:YP_005354524.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354524.1?report=genpept) | Malonyl CoA-acyl carrier protein transacylase  | 
-| 7 | INEALPGP_02135 | [`RefSeq:YP_005354523.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354523.1?report=genpept) | 3-oxoacyl-ACP reductase  | 
-| 8 | INEALPGP_02136 | [`RefSeq:YP_005354522.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354522.1?report=genpept) | beta-ketoacyl-acyl-carrier-protein synthase II | 
-| 9 | INEALPGP_02137 | [`RefSeq:YP_005354521.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354521.1?report=genpept) | acetyl-CoA carboxylase, biotin carboxyl carrier protein  | 
-| 10 | INEALPGP_02138 | [`RefSeq:YP_005354520.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354520.1?report=genpept) | (3R)-hydroxymyristoyl-[acyl carrier protein] dehydratase  | 
-| 11 | INEALPGP_02139 | [`RefSeq:YP_005354519.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354519.1?report=genpept) | acetyl-CoA carboxylase, biotin carboxylase subunit | 
-| 12 | INEALPGP_02140 | [`RefSeq:YP_005354518.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354518.1?report=genpept) | acetyl-CoA carboxylase, carboxyl transferase subunit beta | 
-| 13 | INEALPGP_02141 | [`RefSeq:YP_005354517.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354517.1?report=genpept) | acetyl-CoA carboxylase, carboxyl transferase subunit alpha | 
-| 14 | INEALPGP_02382 | [`RefSeq:YP_005354315.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354315.1?report=genpept) | Phosphoribosylaminoimidazole-succinocarboxamide synthase  | 
-| 15 | INEALPGP_02383 | [`RefSeq:YP_005354314.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354314.1?report=genpept) | phosphoribosylformylglycinamidine synthase subunit PurS  | 
-| 16 | INEALPGP_02384 | [`RefSeq:YP_005354313.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354313.1?report=genpept) | Phosphoribosylformylglycinamidine synthase I | 
-| 17 | INEALPGP_02385 | [`RefSeq:YP_005354312.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354312.1?report=genpept) | Phosphoribosylformylglycinamidine synthase II  | 
-| 18 | INEALPGP_02386 | [`RefSeq:YP_005354311.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354311.1?report=genpept) | Amidophosphoribosyltransferase  | 
-| 19 | INEALPGP_02387 | [`RefSeq:YP_005354310.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354310.1?report=genpept) | Phosphoribosylformylglycinamidine cyclo-ligase  | 
-| 20 | INEALPGP_02388 | [`RefSeq:YP_005354309.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354309.1?report=genpept) | Phosphoribosylglycinamide formyltransferase  | 
-| 21 | INEALPGP_02389 | [`RefSeq:YP_005354308.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354308.1?report=genpept) | bifunctional purine biosynthesis protein PurH  | 
-| 22 | INEALPGP_02390 | [`RefSeq:YP_005354307.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354307.1?report=genpept) | Phosphoribosylamine--glycine ligase  | 
-| 23 | INEALPGP_02443 | `NA` | Hypothetical Protein  | 
-| 24 | INEALPGP_02621 | [`RefSeq:YP_005354078.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354078.1?report=genpept) | alkyl hydroperoxide reductase subunit C  | 
-| 25 | INEALPGP_02651 | [`RefSeq:YP_005354680.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354680.1?report=genpept) | short chain dehydrogenase/reductase family oxidoreductase  | 
-| 26 | INEALPGP_02654 | [`RefSeq:YP_005354683.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354683.1?report=genpept) | glycosyl transferase family protein  | 
-| 27 | INEALPGP_02655 | [`RefSeq:YP_005354684.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354684.1?report=genpept) | glycosyl transferase family protein  | 
-| 28 | INEALPGP_02769 | [`RefSeq:YP_005354860.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354860.1?report=genpept) | PTS system fructose-specific transporter subunit IIABC  | 
-| 29 | INEALPGP_02770 | [`RefSeq:YP_005354861.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354861.1?report=genpept) | hexose kinase  | 
-| 30 | INEALPGP_02771 | [`RefSeq:YP_005354862.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354862.1?report=genpept) | DeoR-like helix-turn-helix protein  | 
+Table 1: View of the most significant upregulated (↑) or downregulated (↓) genes, where their prokka id has been makkes to the Gene ID (e.g., through RefSeq), as well as the type and description.
+|  | ↑/↓  | Prokka ID | Gene ID | Type | Description | 
+|:---:|:---:|:---:|:---|:---:|:---|
+| 1 | ↑ | INEALPGP_00539 | [`RefSeq:YP_005353686.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353686.1?report=genpept) | CDS | sodium/galactoside symporter  | 
+| 2 | ↑ | INEALPGP_00657 | [`RefSeq:YP_005353809.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353809.1?report=genpept) | CDS | putative lysine decarboxylase  | 
+| 3 | ↑ | INEALPGP_00986 | [`RefSeq:YP_005355483.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355483.1?report=genpept) | CDS | oligopeptide ABC superfamily ATP binding cassette transporter, binding protein | 
+| 4 | ↑ | INEALPGP_00988 | [`RefSeq:YP_005355481.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355481.1?report=genpept) | CDS | oligopeptide ABC superfamily ATP binding cassette transporter, membrane protein | 
+| 5 | ↑ | INEALPGP_02133 | [`RefSeq:YP_005354525.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354525.1?report=genpept) | CDS | acyl carrier protein | 
+| 6 | ↑ | INEALPGP_02134 | [`RefSeq:YP_005354524.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354524.1?report=genpept) | CDS | Malonyl CoA-acyl carrier protein transacylase  | 
+| 7 | ↑ | INEALPGP_02135 | [`RefSeq:YP_005354523.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354523.1?report=genpept) | CDS | 3-oxoacyl-ACP reductase  | 
+| 8 | ↑ | INEALPGP_02136 | [`RefSeq:YP_005354522.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354522.1?report=genpept) | CDS | beta-ketoacyl-acyl-carrier-protein synthase II | 
+| 9 | ↑ | INEALPGP_02137 | [`RefSeq:YP_005354521.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354521.1?report=genpept) | CDS | acetyl-CoA carboxylase, biotin carboxyl carrier protein  | 
+| 10 | ↑ | INEALPGP_02138 | [`RefSeq:YP_005354520.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354520.1?report=genpept) | CDS | (3R)-hydroxymyristoyl-[acyl carrier protein] dehydratase  | 
+| 11 | ↑ | INEALPGP_02139 | [`RefSeq:YP_005354519.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354519.1?report=genpept) | CDS | acetyl-CoA carboxylase, biotin carboxylase subunit | 
+| 12 | ↑ | INEALPGP_02140 | [`RefSeq:YP_005354518.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354518.1?report=genpept) | CDS | acetyl-CoA carboxylase, carboxyl transferase subunit beta | 
+| 13 | ↑ | INEALPGP_02141 | [`RefSeq:YP_005354517.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354517.1?report=genpept) | CDS | acetyl-CoA carboxylase, carboxyl transferase subunit alpha | 
+| 14 | ↑ | INEALPGP_02382 | [`RefSeq:YP_005354315.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354315.1?report=genpept) | CDS | Phosphoribosylaminoimidazole-succinocarboxamide synthase  | 
+| 15 | ↑ | INEALPGP_02383 | [`RefSeq:YP_005354314.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354314.1?report=genpept) | CDS | phosphoribosylformylglycinamidine synthase subunit PurS  | 
+| 16 | ↓ | INEALPGP_02384 | [`RefSeq:YP_005354313.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354313.1?report=genpept) | CDS | Phosphoribosylformylglycinamidine synthase I | 
+| 17 | ↓ | INEALPGP_02385 | [`RefSeq:YP_005354312.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354312.1?report=genpept) | CDS | Phosphoribosylformylglycinamidine synthase II  | 
+| 18 | ↓ | INEALPGP_02386 | [`RefSeq:YP_005354311.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354311.1?report=genpept) | CDS | Amidophosphoribosyltransferase  | 
+| 19 | ↓ | INEALPGP_02387 | [`RefSeq:YP_005354310.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354310.1?report=genpept) | CDS | Phosphoribosylformylglycinamidine cyclo-ligase  | 
+| 20 | ↓ | INEALPGP_02388 | [`RefSeq:YP_005354309.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354309.1?report=genpept) | CDS | Phosphoribosylglycinamide formyltransferase  | 
+| 21 | ↓ | INEALPGP_02389 | [`RefSeq:YP_005354308.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354308.1?report=genpept) | CDS | bifunctional purine biosynthesis protein PurH  | 
+| 22 | ↓ | INEALPGP_02390 | [`RefSeq:YP_005354307.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354307.1?report=genpept) | CDS | Phosphoribosylamine--glycine ligase  | 
+| 23 | ↓ | INEALPGP_02443 | `NA` | CDS | Hypothetical Protein  | 
+| 24 | ↓ | INEALPGP_02621 | [`RefSeq:YP_005354078.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354078.1?report=genpept) | CDS | alkyl hydroperoxide reductase subunit C  | 
+| 25 | ↓ | INEALPGP_02651 | [`RefSeq:YP_005354680.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354680.1?report=genpept) | CDS | short chain dehydrogenase/reductase family oxidoreductase  | 
+| 26 | ↓ | INEALPGP_02654 | [`RefSeq:YP_005354683.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354683.1?report=genpept) | CDS | glycosyl transferase family protein  | 
+| 27 | ↓ | INEALPGP_02655 | [`RefSeq:YP_005354684.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354684.1?report=genpept) | CDS | glycosyl transferase family protein  | 
+| 28 | ↓ | INEALPGP_02769 | [`RefSeq:YP_005354860.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354860.1?report=genpept) | CDS | PTS system fructose-specific transporter subunit IIABC  | 
+| 29 | ↓ | INEALPGP_02770 | [`RefSeq:YP_005354861.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354861.1?report=genpept) | CDS | hexose kinase  | 
+| 30 | ↓ | INEALPGP_02771 | [`RefSeq:YP_005354862.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354862.1?report=genpept) | CDS | DeoR-like helix-turn-helix protein  | 
 
