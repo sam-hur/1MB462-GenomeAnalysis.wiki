@@ -432,7 +432,7 @@ Output for BUSCO:
 
 
 Table 1: An overview of the top 20 DEGs, their database (per the Prokka annotation), and their function.
-| | Prokka ID | Gene ID | Gene Description | 
+| | Prokka ID | Gene ID | Description | 
 |:---:|:---:|:---|:---|
 |  1  |  INEALPGP_00175  |  [`RefSeq:YP_005353297.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353297.1?report=genpept) | elongation factor Tu |
 |  2  |  INEALPGP_01757  |  [`RefSeq:YP_005355811.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355811.1?report=genpept) |  NlpC/P60 family lipoprotein  |
