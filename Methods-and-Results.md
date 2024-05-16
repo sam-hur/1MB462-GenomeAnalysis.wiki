@@ -424,32 +424,43 @@ Output for BUSCO:
 
 <table style="border-collapse: collapse; border: none;">
   <tr>
-     <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/93263d93-4fb4-4221-a059-7c4658f86c9d">
+     <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/2e3cd8ae-5f02-440f-ba19-538c4aa0721b">
      <br />
      Figure 8. A heatmap showcasing the significant (`padj < 0.01`) differential expression genes, denoted by their Prokka ID (as indicated by the `INEALPGP_*` labels).
   </tr>
 </table>
 
 
-Table 1: An overview of the top 20 DEGs, their database (per the Prokka annotation), and their function.
-| | Prokka ID | Gene ID | Description | 
+|  | Prokka ID | Gene ID | Description | 
 |:---:|:---:|:---|:---|
-|  1  |  INEALPGP_00175  |  [`RefSeq:YP_005353297.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353297.1?report=genpept) | elongation factor Tu |
-|  2  |  INEALPGP_01757  |  [`RefSeq:YP_005355811.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355811.1?report=genpept) |  NlpC/P60 family lipoprotein  |
-|  3  |  INEALPGP_00745  | [`RefSeq:YP_005353898.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353898.1?report=genpept) | fructose-bisphosphate aldolase |  4  | INEALPGP_01184 | [`RefSeq:YP_005355278.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355278.1?report=genpept) | glyceraldehyde-3-phosphate dehydrogenase |
-|  5  | INEALPGP_01951 | [`RefSeq:YP_005355651.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355651.1?report=genpept) | 50S ribosomal protein L10 |
-|  6  | INEALPGP_01004 | [`RefSeq:YP_005355465.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355465.1?report=genpept) | membrane protein |
-|  7  | INEALPGP_00174 | [`RefSeq:YP_005353296.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353296.1?report=genpept) | translation elongation factor G |
-|  8  | INEALPGP_01440 | NA | Hypothetical Protein |
-|  9  | INEALPGP_00197 | [`RefSeq:YP_005353319.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353319.1?report=genpept) | preprotein translocase subunit SecY |
-|  10  | INEALPGP_02125 | [`RefSeq:YP_005354533.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354533.1?report=genpept) | phosphoenolpyruvate-protein phosphotransferase |
-|  11  | INEALPGP_02626 | [`RefSeq:YP_005354073.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354073.1?report=genpept) | penicillin binding protein transpeptidase domain protein |
-|  12  | INEALPGP_01187 | [`RefSeq:YP_005355275.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355275.1?report=genpept) | enolase |
-|  13  | INEALPGP_00986 | [`RefSeq:YP_005355483.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355483.1?report=genpept) | oligopeptide ABC superfamily ATP binding cassette transporter, binding protein |
-|  14  | INEALPGP_02844 | [`RefSeq:YP_005354935.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354935.1?report=genpept) | arginyl-tRNA synthetase |
-|  15  | INEALPGP_00204 | [`RefSeq:YP_005353326.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353326.1?report=genpept) | 50S ribosomal protein L17 |
-|  16  | INEALPGP_02385 | [`RefSeq:YP_005354312.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354312.1?report=genpept) | Phosphoribosylformylglycinamidine synthase II |
-|  17  | INEALPGP_00330 | [`RefSeq:YP_005353443.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353443.1?report=genpept) | aldehyde-alcohol dehydrogenase |
-|  18  | INEALPGP_02487 | [`RefSeq:YP_005354212.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354212.1?report=genpept) | transketolase |
-|  19  | INEALPGP_01952 | [`RefSeq:YP_005355650.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355650.1?report=genpept) | 50S ribosomal protein L7/L12 |
-|  20  | INEALPGP_01185 | [`RefSeq:YP_005355277.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355277.1?report=genpept) | phosphoglycerate kinase |
+| 1 | INEALPGP_00539 | [`RefSeq:YP_005353686.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353686.1?report=genpept) | sodium/galactoside symporter  | 
+| 2 | INEALPGP_00657 | [`RefSeq:YP_005353809.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353809.1?report=genpept) | putative lysine decarboxylase  | 
+| 3 | INEALPGP_00986 | [`RefSeq:YP_005355483.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355483.1?report=genpept) | oligopeptide ABC superfamily ATP binding cassette transporter, binding protein | 
+| 4 | INEALPGP_00988 | [`RefSeq:YP_005355481.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355481.1?report=genpept) | oligopeptide ABC superfamily ATP binding cassette transporter, membrane protein | 
+| 5 | INEALPGP_02133 | [`RefSeq:YP_005354525.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354525.1?report=genpept) | acyl carrier protein | 
+| 6 | INEALPGP_02134 | [`RefSeq:YP_005354524.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354524.1?report=genpept) | Malonyl CoA-acyl carrier protein transacylase  | 
+| 7 | INEALPGP_02135 | [`RefSeq:YP_005354523.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354523.1?report=genpept) | 3-oxoacyl-ACP reductase  | 
+| 8 | INEALPGP_02136 | [`RefSeq:YP_005354522.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354522.1?report=genpept) |   | 
+| 9 | INEALPGP_02137 | [`RefSeq:YP_005354521.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354521.1?report=genpept) |   | 
+| 10 | INEALPGP_02138 | [`RefSeq:YP_005354520.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354520.1?report=genpept) |   | 
+| 11 | INEALPGP_02139 | [`RefSeq:YP_005354519.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354519.1?report=genpept) |   | 
+| 12 | INEALPGP_02140 | [`RefSeq:YP_005354518.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354518.1?report=genpept) |   | 
+| 13 | INEALPGP_02141 | [`RefSeq:YP_005354517.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354517.1?report=genpept) |   | 
+| 14 | INEALPGP_02382 | [`RefSeq:YP_005354315.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354315.1?report=genpept) |   | 
+| 15 | INEALPGP_02383 | [`RefSeq:YP_005354314.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354314.1?report=genpept) |   | 
+| 16 | INEALPGP_02384 | [`RefSeq:YP_005354313.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354313.1?report=genpept) |   | 
+| 17 | INEALPGP_02385 | [`RefSeq:YP_005354312.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354312.1?report=genpept) |   | 
+| 18 | INEALPGP_02386 | [`RefSeq:YP_005354311.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354311.1?report=genpept) |   | 
+| 19 | INEALPGP_02387 | [`RefSeq:YP_005354310.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354310.1?report=genpept) |   | 
+| 20 | INEALPGP_02388 | [`RefSeq:YP_005354309.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354309.1?report=genpept) |   | 
+| 21 | INEALPGP_02389 | [`RefSeq:YP_005354308.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354308.1?report=genpept) |   | 
+| 22 | INEALPGP_02390 | [`RefSeq:YP_005354307.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354307.1?report=genpept) |   | 
+| 23 | INEALPGP_02443 | `NA` | Hypothetical Protein  | 
+| 24 | INEALPGP_02621 | [`RefSeq:YP_005354078.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354078.1?report=genpept) |   | 
+| 25 | INEALPGP_02651 | [`RefSeq:YP_005354680.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354680.1?report=genpept) |   | 
+| 26 | INEALPGP_02654 | [`RefSeq:YP_005354683.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354683.1?report=genpept) |   | 
+| 27 | INEALPGP_02655 | [`RefSeq:YP_005354684.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354684.1?report=genpept) |   | 
+| 28 | INEALPGP_02769 | [`RefSeq:YP_005354860.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354860.1?report=genpept) |   | 
+| 29 | INEALPGP_02770 | [`RefSeq:YP_005354861.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354861.1?report=genpept) |   | 
+| 30 | INEALPGP_02771 | [`RefSeq:YP_005354862.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354862.1?report=genpept) |   | 
+
