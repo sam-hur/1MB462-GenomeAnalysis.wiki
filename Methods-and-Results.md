@@ -422,7 +422,6 @@ Output for BUSCO:
 
 `DESeq2` is a descriptive statistical package for plotting and assessing differential gene expressions (DGEs) and the quality, thereby facilitating further independent downstream analysis from its outputs. A complete, descriptive walk-through tutorial is provided in the documentation found above, so discussion here will be limited to the results of the analysis. A heatmap (using `pheatmap`) can be viewed in Figure 8 below or you may turn to Table 1 for information on the matching genes. 
 
-Output for BUSCO:
 <table style="border-collapse: collapse; border: none;">
   <tr>
      <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/93263d93-4fb4-4221-a059-7c4658f86c9d">
