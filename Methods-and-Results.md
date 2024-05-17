@@ -431,7 +431,7 @@ Output for BUSCO:
 </table>
 
 Table 1: View of the most significant upregulated (↑) or downregulated (↓) genes, where their prokka id has been makkes to the Gene ID (e.g., through RefSeq), as well as the type and description.
-|  | ↑/↓ | Prokka ID | Gene ID | Type | Description | 
+|  | <span>↑/↓</span> | Prokka ID | Gene ID | Type | Description | 
 |:-:|:----:|:---:|:---|:---:|:---|
 | 1 | ↑ | INEALPGP_00539 | [`RefSeq:YP_005353686.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353686.1?report=genpept) | CDS | sodium/galactoside symporter  | 
 | 2 | ↑ | INEALPGP_00657 | [`RefSeq:YP_005353809.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353809.1?report=genpept) | CDS | putative lysine decarboxylase  | 
