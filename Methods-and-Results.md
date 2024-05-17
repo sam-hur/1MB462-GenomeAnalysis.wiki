@@ -1,8 +1,8 @@
 # Read preprocessing
 
-## 00_FastQC
----
-| [FastQC Documentation](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) | Version| 0.11.9 | 
+## [00_FastQC](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/00_fastqc.sh)
+
+| [FastQC Documentation](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) | Version | 0.11.9 | 
 |:---:|:---:|:---:|
 
 When genome data has been extracted and put through a lab for sequencing, the resulting nucleotide basepair reads are available for processing. As part of the preprocessing pipeline, upon receiving this data, we first need to check the quality of the reads in order to infer what preprocessing methods are appropriate to perform. A popular software used for quality control on freshly sequenced (trimmed/untrimmed) data is `FastQC`. By using FastQC, we may input `.bam`, `.sam`, or fastq formats (`.fastq`, `.fq`) in order to retrieve the relevant quality scores for the read.  Moreover, it is able to provide insight into the particular adapters used when working with Illumina reads, which is useful for library selection for the subsequent trimming of these adapters, which itself is commonly the next step in the pipeline process.
@@ -37,8 +37,8 @@ Figure 2b: Quality scores for FastQC for the PacBio Reads, indicating low qualit
 
 
 
-## 01_Trimmomatic
----
+## [01_Trimmomatic](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/01_trimmomatic.sh)
+
 | [Trimmomatic Documentation](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf) | Version| 0.39 | 
 |:---:|:---:|:---:|
 
@@ -55,8 +55,8 @@ U2="$out/trimmed_data/Illumina_trimmed_2U.fq"
 
 java -jar $TRIMMOMATIC_ROOT/trimmomatic.jar \
 PE -threads 2 -phred64 $Il1 $Il2 $P1 $U1 $P2 $U2 \
-ILLUMINACLIP:"$TRIMMOMATIC_HOME/adapters/TruSeq3-PE.fa":2:30:10 \
-LEADING:3 SLIDINGWINDOW:5:20 MINLEN:36 \
+ILLUMINACLIP:"$TRIMMOMATIC_HOME/adapters/TruSeq3-PE.fa":2:30:7 \
+LEADING:3 SLIDINGWINDOW:5:20 \
 > $out/trimmed_data/log.out
 
 ```
@@ -68,16 +68,14 @@ The table below showcases the common paremeter fields and their respective descr
 - `Il1` and `Il2` are input files
 - `P1`, `U1`, `P2` and `U2` are the output files
 - `ILLUMINACLIP`: Cut adapter and other illumina-specific sequences from the read.
-    - the `TruSeq3` adapter was used with the paired-end configuration using a `2:3:10` parameter. These values represent the seed mismatches allowed, palindrome clip threshold, and simple clip threshold, respectively. However, because Illumina sequences did not have adapters and came pre-trimmed.
+    - the `TruSeq3` adapter was used with the paired-end configuration using a `2:3:7` parameter. These values represent the seed mismatches allowed, palindrome clip threshold, and simple clip threshold, respectively. However, because Illumina sequences did not have adapters and came pre-trimmed.
 - `SLIDINGWINDOW:5:20` performs sliding window trimming, trimming bases if the average quality within a window of 5 bases falls below 20.
-- `MINLEN:36` specifies the minimum length a read must have after trimming to be retained.
-
 In addition to providing a trimmed output, the use of `trimmomatic` helps inform us of the total loss of reads or the survival rate post-trim.
 
 
-## 02_FastQC (on Trimmed Data)
----
-Following the same logic as previously mentioned, we can use `FastQC` for a comparative view on the descriptive differences between pre-trimmed and the now-trimmed data quality. By removing low-quality bases and regions, the overall quality of the read improves, which can lead to better downstream analysis results. Per the images below, trimming resulted in a noticeable improvement on the quality of our Illumina reads.
+## [02_FastQC (on Trimmed Data)](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/02_fastqc_post_trim.sh)
+
+Following the same logic as previously mentioned, we can use `FastQC` for a comparative view on the descriptive differences between pre-trimmed and the now-trimmed data quality. By removing low-quality bases and regions, the overall quality of the read improves, which can lead to better downstream analysis results. Per the images below, trimming resulted in a slight improvement on the quality of our Illumina reads.
 
 <table style="border-collapse: collapse; border: none;">
   <tr>
@@ -100,8 +98,8 @@ Following the same logic as previously mentioned, we can use `FastQC` for a comp
 </table>
 
 
-## 03_MultiQC
----
+## [03_MultiQC](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/03_multiqc.sh)
+
 |[MultiQC documentation](https://multiqc.info/docs/) | Version| 1.12 | 
 |:---:|:---:|:---:|
 
@@ -116,8 +114,7 @@ Figure 4: A screenshot of the landing page of the MultiQC web interface, which a
 Following an initial assessment of the NGS data quality scores pre- and post- trim and preprocessing of the read data, it is time to assemble the fragmented reads into a single assembly representing the sampled genome. Several software packages are available to meet this purpose, and assemblers may have varying performance based on the complexity and nature of the input data (e.g., the complexity of the genome being analyzed). For the purpose of this project, two *de novo* assemblers were elected for the job: `Flye` and `SPAdes`.
 
 
-## 04_Flye
----
+## [04_Flye](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/04_flye.sh)
 
 | [Flye documentation](https://github.com/fenderglass/Flye/blob/flye/docs/USAGE.md) | Version | 2.9.1 | 
 |:---:|:---:|:---:|
@@ -148,8 +145,8 @@ The outputs of this assembler contain several files and folders pertaining to th
 - `params.json` contains information on parameter-specific values used during the assembly run.
 
 
-### 05_SPAdes
----
+## [05_SPAdes](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/05_spades.sh)
+
 | [SPAdes documentation](https://github.com/ablab/spades) | Version | 3.15.5 | 
 |:---:|:---:|:---:|
 
@@ -169,8 +166,8 @@ Where:
 Similar to Flye, it outputs a dense file tree with comparable files such as including graphs (e.g., `assembly_graph.fastg`, `assembly_graph_after_simplification.gfa` and `assembly_graph_with_scaffolds.gfa`). Here, the `contigs.fasta` provides us with our assembled genome and information related to the individual contigs in FASTA format. We also obtain information on the contig paths, where each contig has been considered a node in a network, and like Flye there is a `params.txt` folder specifying the execution parameters.
 
 
-### 06_QUAST (Quality Assessment Tool for Genome Assemblies)
----
+## [06_QUAST (Quality Assessment Tool for Genome Assemblies)](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/06_assemblyQC_quast.sh)
+
 | [QUAST documentation](https://sourceforge.net/projects/quast/) | Version | 5.0.2 | 
 |:---:|:---:|:---:|
 
@@ -180,7 +177,7 @@ As implied by the name, `QUAST` is a software targeted towards quality assessmen
 Figure 5: A snapshot of the basic report from QUAST.
 
 
-### 07_MUMmerplot (+ Synteny comparison)
+## [07_MUMmerplot (+ Synteny comparison)](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/07_assemblyQC_mummerplot.sh)
 ---
 | [MUMmer documentation](https://sourceforge.net/projects/mummer/) | Version | 4.0.0rc1 | 
 |:---:|:---:|:---:|
@@ -221,8 +218,8 @@ Now that an assembly has been selected for, and its quality assessed to be satis
 
 For annotation, `Prokka` was mainly used, although annotation was also performed using `eggNOG-mapper` as a supporting tool. 
 
-## 08_Prokka
----
+## [08_Prokka](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/08_annotation_Prokka.sh)
+
 | [Prokka documentation](https://github.com/tseemann/prokka#invoking-prokka) | Version | 1.45-5b58020 | 
 |:---:|:---:|:---:|
 
@@ -253,8 +250,8 @@ where:
 - `--strain` provides context for annotating according to the specific bacterial strain under investigation. 
 - `$assembly` refers to the path for our chosen assembly (`Flye`)
 
-## 09_eggNOG-mapper (Annotation 2)
----
+## [09_eggNOG-mapper](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/09_annotation_EggNOG-mapper.sh)
+
 | [eggNOG-mapper documentation](https://github.com/eggnogdb/eggnog-mapper/wiki/) | Version | 2.1.9 | 
 |:---:|:---:|:---:|
 
@@ -285,8 +282,8 @@ Now that we have annotated our assembly, it was time to map the RNA-seq data to 
 
 
 
-## 10_BWA
----
+## [10_BWA](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/10_mapping_BWA.sh)
+
 | [BWA documentation](http://bio-bwa.sourceforge.net/bwa.shtml) | Version | 0.7.18 | 
 |:---:|:---:|:---:|
 
@@ -334,8 +331,8 @@ This script explores the following workflow:
 
 
 
-## 11_HtSeq (Read counts)
----
+## [11_HtSeq](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/11_read_count_HtSeq.sh)
+
 | [HtSeq documentation](https://htseq.readthedocs.io/en/release_0.9.1/count.html#count) | Version | 2.0.2 | 
 |:---:|:---:|:---:|
 
@@ -362,8 +359,8 @@ where:
 - `<(sed '/^##FASTA/Q' $prokka)` - Our annotation file to be positioned at `<`. Before using this as input, we remove the FASTA header info programmatically from our `Prokka` annotation to ensure compatibility with invoking the software. Keeping it in will result in an error.
 - `> ...` - writes the output to the specified path
 
-## 12_BUSCO(QC for Assembly + Annotation)
----
+## [12_BUSCO](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/12_QS_Assembly-Annotation_Busco.sh)
+
 | [BUSCO documentation](https://busco.ezlab.org/busco_userguide.html) | Version | 5.5.0 | 
 |:---:|:---:|:---:|
 
@@ -415,8 +412,8 @@ Output for BUSCO:
 </table>
 
 
-## 13_DESeq2 (Differential Gene Expression)
----
+## [13_DESeq2 (Differential Gene Expression)](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/DGE.R)
+
 | [DESeq2 documentation](https://bioc.ism.ac.jp/packages/2.14/bioc/vignettes/DESeq2/inst/doc/beginner.pdf) | Version | 1.44.0 | 
 |:---:|:---:|:---:|
 
@@ -617,7 +614,7 @@ Table 2: Exploring the gene ontology of the genes outlines in *Table 1*, this ta
 </table>
 
 
-# Additional Analysis: Plasmid identification
+# Plasmid identification
 When searching for a simple web interface to perform the plasmid identification on the `Flye` assembly, I came across [this](https://www.reddit.com/r/bioinformatics/comments/179uyc5/finding_plasmids_in_rast/) post, mentioning `Plasmidfinder` as a simple tool for plasmid discovery. This was ran with default parameters, using the `assembly.fasta` file from the [Flye assembly](#04_Flye). This provided the following [report](https://cge.food.dtu.dk//cgi-bin/webface.fcgi?jobid=66473BB700006C2A8AAA16FC):
 
 <table style="border-collapse: collapse; border: none;">
