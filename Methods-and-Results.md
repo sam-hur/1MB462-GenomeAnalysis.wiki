@@ -56,7 +56,7 @@ U2="$out/trimmed_data/Illumina_trimmed_2U.fq"
 java -jar $TRIMMOMATIC_ROOT/trimmomatic.jar \
 PE -threads 2 -phred64 $Il1 $Il2 $P1 $U1 $P2 $U2 \
 ILLUMINACLIP:"$TRIMMOMATIC_HOME/adapters/TruSeq3-PE.fa":2:30:7 \
-LEADING:3 SLIDINGWINDOW:5:20 \
+SLIDINGWINDOW:5:20 \
 > $out/trimmed_data/log.out
 
 ```
