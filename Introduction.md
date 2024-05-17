@@ -139,7 +139,7 @@ The following timeline is proposed to ensure that project targets are met in a t
 |✓| 2024/04/09 - 2024/04/10 | (DNA) Annotation + QC | 2d | Prokka, eggNOGmapper | UPPMAX |
 |✓| 2024/04/11 - 2024/04/12 | (RNA > DNA Mapping) Aligner | 2d | BWA | UPPMAX |
 |✓| 2024/04/13 - 2024/04/17 | Differential Gene Expression | 5d | HtSeq, DESeq2 | UPPMAX, Local |
-|| 2024/04/22 - 2024/04/24 | Plasmid Identification | 2d | | Local |
+|✓| 2024/04/22 - 2024/04/24 | Plasmid Identification | 2d | | Local |
 || 2024/04/25 - 2024/04/26 | SNP Calling | 2d | | Local |
 || 2024/04/27 - 2024/04/30 | Antibiotic Resistance | 4d | | Local |
 || 2024/05/01 - 2024/05/12 | Buffer time \| flex time \| additional analysis of results | 12d | | UPPMAX, Local |
