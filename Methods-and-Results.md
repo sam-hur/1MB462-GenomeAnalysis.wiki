@@ -430,42 +430,44 @@ Output for BUSCO:
   </tr>
 </table>
 
-Table 1: View of the most significant upregulated (`↑`) or downregulated (`↓`) genes, where their prokka id has been makkes to the Gene ID (e.g., through RefSeq), as well as the type and description. All annotated results are coding sequence (CDS) types. Genes left blank could not be located on the NCBI database.
-|  | ↑↓ | Prokka ID | Gene ID | Gene | Description | 
-|-:|:--:|---|:---:|:---:|:---|
-| 1 | ↑ | INEALPGP_00539 | [`RefSeq:YP_005353686.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353686.1?report=genpept) |  | sodium/galactoside symporter  | 
-| 2 | ↑ | INEALPGP_00657 | [`RefSeq:YP_005353809.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353809.1?report=genpept) |  | putative lysine decarboxylase  | 
-| 3 | ↑ | INEALPGP_00986 | [`RefSeq:YP_005355483.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355483.1?report=genpept) |  | oligopeptide ABC superfamily ATP binding cassette transporter, binding protein | 
-| 4 | ↑ | INEALPGP_00988 | [`RefSeq:YP_005355481.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355481.1?report=genpept) | opp3b | oligopeptide ABC superfamily ATP binding cassette transporter, membrane protein | 
-| 5 | ↑ | INEALPGP_02133 | [`RefSeq:YP_005354525.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354525.1?report=genpept) |  | acyl carrier protein | 
-| 6 | ↑ | INEALPGP_02134 | [`RefSeq:YP_005354524.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354524.1?report=genpept) | fabD | Malonyl CoA-acyl carrier protein transacylase  | 
-| 7 | ↑ | INEALPGP_02135 | [`RefSeq:YP_005354523.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354523.1?report=genpept) | fabG | 3-oxoacyl-ACP reductase  | 
-| 8 | ↑ | INEALPGP_02136 | [`RefSeq:YP_005354522.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354522.1?report=genpept) | fabF | beta-ketoacyl-acyl-carrier-protein synthase II | 
-| 9 | ↑ | INEALPGP_02137 | [`RefSeq:YP_005354521.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354521.1?report=genpept) | accB | acetyl-CoA carboxylase, biotin carboxyl carrier protein  | 
-| 10 | ↑ | INEALPGP_02138 | [`RefSeq:YP_005354520.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354520.1?report=genpept) | fabZ | (3R)-hydroxymyristoyl-[acyl carrier protein] dehydratase  | 
-| 11 | ↑ | INEALPGP_02139 | [`RefSeq:YP_005354519.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354519.1?report=genpept) |  | acetyl-CoA carboxylase, biotin carboxylase subunit | 
-| 12 | ↑ | INEALPGP_02140 | [`RefSeq:YP_005354518.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354518.1?report=genpept) | accD | acetyl-CoA carboxylase, carboxyl transferase subunit beta | 
-| 13 | ↑ | INEALPGP_02141 | [`RefSeq:YP_005354517.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354517.1?report=genpept) | CDS | acetyl-CoA carboxylase, carboxyl transferase subunit alpha | 
-| 14 | ↑ | INEALPGP_02382 | [`RefSeq:YP_005354315.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354315.1?report=genpept) | purC | Phosphoribosylaminoimidazole-succinocarboxamide synthase  | 
-| 15 | ↑ | INEALPGP_02383 | [`RefSeq:YP_005354314.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354314.1?report=genpept) | purS | phosphoribosylformylglycinamidine synthase subunit PurS  | 
-| 16 | ↓ | INEALPGP_02384 | [`RefSeq:YP_005354313.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354313.1?report=genpept) | purQ | Phosphoribosylformylglycinamidine synthase I | 
-| 17 | ↓ | INEALPGP_02385 | [`RefSeq:YP_005354312.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354312.1?report=genpept) | purL | Phosphoribosylformylglycinamidine synthase II  | 
-| 18 | ↓ | INEALPGP_02386 | [`RefSeq:YP_005354311.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354311.1?report=genpept) | purF | Amidophosphoribosyltransferase  | 
-| 19 | ↓ | INEALPGP_02387 | [`RefSeq:YP_005354310.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354310.1?report=genpept) | purM | Phosphoribosylformylglycinamidine cyclo-ligase  | 
-| 20 | ↓ | INEALPGP_02388 | [`RefSeq:YP_005354309.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354309.1?report=genpept) | purN | Phosphoribosylglycinamide formyltransferase  | 
-| 21 | ↓ | INEALPGP_02389 | [`RefSeq:YP_005354308.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354308.1?report=genpept) | purH | bifunctional purine biosynthesis protein PurH  | 
-| 22 | ↓ | INEALPGP_02390 | [`RefSeq:YP_005354307.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354307.1?report=genpept) | purD| Phosphoribosylamine--glycine ligase  | 
-| 23 | ↓ | INEALPGP_02443 | `NA` | CDS | Hypothetical Protein  | 
-| 24 | ↓ | INEALPGP_02621 | [`RefSeq:YP_005354078.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354078.1?report=genpept) | ahpC | alkyl hydroperoxide reductase subunit C  | 
-| 25 | ↓ | INEALPGP_02651 | [`RefSeq:YP_005354680.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354680.1?report=genpept) |  | short chain dehydrogenase/reductase family oxidoreductase  | 
-| 26 | ↓ | INEALPGP_02654 | [`RefSeq:YP_005354683.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354683.1?report=genpept) |  | glycosyl transferase family protein  | 
-| 27 | ↓ | INEALPGP_02655 | [`RefSeq:YP_005354684.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354684.1?report=genpept) |  | glycosyl transferase family protein  | 
-| 28 | ↓ | INEALPGP_02769 | [`RefSeq:YP_005354860.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354860.1?report=genpept) |  | PTS system fructose-specific transporter subunit IIABC  | 
-| 29 | ↓ | INEALPGP_02770 | [`RefSeq:YP_005354861.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354861.1?report=genpept) | pfkB | hexose kinase  | 
-| 30 | ↓ | INEALPGP_02771 | [`RefSeq:YP_005354862.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354862.1?report=genpept) |  | DeoR-like helix-turn-helix protein  | 
+Table 1: View of the most significant upregulated (`↑`) or downregulated (`↓`) genes with respect to the control (Serum) vs. treatment condition (BHI), where their prokka id has been makkes to the Gene ID (e.g., through RefSeq), as well as the type and description. All annotated results are coding sequence (CDS) types. Genes left blank could not be located on the NCBI database.
+
+|  | ↑↓ | Prokka ID | Gene ID | Gene | Description |
+|---|:--:|:---|:---|:---|:---|
+| 1 | ↑ | INEALPGP_00986 | [`RefSeq:YP_005355483.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355483.1?report=genpept) |  | oligopeptide ABC superfamily ATP binding cassette transporter, binding protein |
+| 2 | ↑ | INEALPGP_00988 | [`RefSeq:YP_005355481.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005355481.1?report=genpept) | opp3b | oligopeptide ABC superfamily ATP binding cassette transporter, membrane protein |
+| 3 | ↑ | INEALPGP_02382 | [`RefSeq:YP_005354315.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354315.1?report=genpept) | purC | Phosphoribosylaminoimidazole-succinocarboxamide synthase |
+| 4 | ↑ | INEALPGP_02383 | [`RefSeq:YP_005354314.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354314.1?report=genpept) | purS | phosphoribosylformylglycinamidine synthase subunit PurS |
+| 5 | ↑ | INEALPGP_02384 | [`RefSeq:YP_005354313.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354313.1?report=genpept) | purQ | Phosphoribosylformylglycinamidine synthase I |
+| 6 | ↑ | INEALPGP_02385 | [`RefSeq:YP_005354312.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354312.1?report=genpept) | purL | Phosphoribosylformylglycinamidine synthase II |
+| 7 | ↑ | INEALPGP_02386 | [`RefSeq:YP_005354311.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354311.1?report=genpept) | purF | Amidophosphoribosyltransferase |
+| 8 | ↑ | INEALPGP_02387 | [`RefSeq:YP_005354310.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354310.1?report=genpept) | purM | Phosphoribosylformylglycinamidine cyclo-ligase |
+| 9 | ↑ | INEALPGP_02388 | [`RefSeq:YP_005354309.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354309.1?report=genpept) | purN | Phosphoribosylglycinamide formyltransferase |
+| 10 | ↑ | INEALPGP_02389 | [`RefSeq:YP_005354308.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354308.1?report=genpept) | purH | bifunctional purine biosynthesis protein PurH |
+| 11 | ↑ | INEALPGP_02390 | [`RefSeq:YP_005354307.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354307.1?report=genpept) | purD | Phosphoribosylamine--glycine ligase |
+| 12 | ↑ | INEALPGP_02443 | `NA` | CDS | Hypothetical Protein |
+| 13 | ↑ | INEALPGP_02651 | [`RefSeq:YP_005354680.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354680.1?report=genpept) |  | short chain dehydrogenase/reductase family oxidoreductase |
+| 14 | ↑ | INEALPGP_02654 | [`RefSeq:YP_005354683.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354683.1?report=genpept) |  | glycosyl transferase family protein |
+| 15 | ↑ | INEALPGP_02655 | [`RefSeq:YP_005354684.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354684.1?report=genpept) |  | glycosyl transferase family protein |
+| 16 | ↓ | INEALPGP_00539 | [`RefSeq:YP_005353686.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353686.1?report=genpept) |  | sodium/galactoside symporter |
+| 17 | ↓ | INEALPGP_00657 | [`RefSeq:YP_005353809.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353809.1?report=genpept) |  | putative lysine decarboxylase |
+| 18 | ↓ | INEALPGP_02133 | [`RefSeq:YP_005354525.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354525.1?report=genpept) |  | acyl carrier protein |
+| 19 | ↓ | INEALPGP_02134 | [`RefSeq:YP_005354524.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354524.1?report=genpept) | fabD | Malonyl CoA-acyl carrier protein transacylase |
+| 20 | ↓ | INEALPGP_02135 | [`RefSeq:YP_005354523.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354523.1?report=genpept) | fabG | 3-oxoacyl-ACP reductase |
+| 21 | ↓ | INEALPGP_02136 | [`RefSeq:YP_005354522.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354522.1?report=genpept) | fabF | beta-ketoacyl-acyl-carrier-protein synthase II |
+| 22 | ↓ | INEALPGP_02137 | [`RefSeq:YP_005354521.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354521.1?report=genpept) | accB | acetyl-CoA carboxylase, biotin carboxyl carrier protein |
+| 23 | ↓ | INEALPGP_02138 | [`RefSeq:YP_005354520.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354520.1?report=genpept) | fabZ | (3R)-hydroxymyristoyl-[acyl carrier protein] dehydratase |
+| 24 | ↓ | INEALPGP_02139 | [`RefSeq:YP_005354519.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354519.1?report=genpept) |  | acetyl-CoA carboxylase, biotin carboxylase subunit |
+| 25 | ↓ | INEALPGP_02140 | [`RefSeq:YP_005354518.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354518.1?report=genpept) | accD | acetyl-CoA carboxylase, carboxyl transferase subunit beta |
+| 26 | ↓ | INEALPGP_02141 | [`RefSeq:YP_005354517.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354517.1?report=genpept) | CDS | acetyl-CoA carboxylase, carboxyl transferase subunit alpha |
+| 27 | ↓ | INEALPGP_02621 | [`RefSeq:YP_005354078.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354078.1?report=genpept) | ahpC | alkyl hydroperoxide reductase subunit C |
+| 28 | ↓ | INEALPGP_02769 | [`RefSeq:YP_005354860.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354860.1?report=genpept) |  | PTS system fructose-specific transporter subunit IIABC |
+| 29 | ↓ | INEALPGP_02770 | [`RefSeq:YP_005354861.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354861.1?report=genpept) | pfkB | hexose kinase |
+| 30 | ↓ | INEALPGP_02771 | [`RefSeq:YP_005354862.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354862.1?report=genpept) |  | DeoR-like helix-turn-helix protein |
+
 
 A total of 10 genes found held overlap with the work depicted in [Zhang et al., 2017](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4299-9). These are:
-- `↑` *fabD*, `↑` *fabF*, `↑` *accB*, `↑` *accD*, `↓` *purL*, `↓` *purM*, `↓` *purN*, `↓` *purH*, `↓` *purD*, `↓` *ahpC*
+- `↓ ` *fabD*, `↓` *fabF*, `↓` *accB*, `↓` *accD*, `↑` *purL*, `↑` *purM*, `↑` *purN*, `↑` *purH*, `↑` *purD*, `↓` *ahpC*
 
 Table 2: Exploring the gene ontology of the genes outlines in *Table 1*, this table outlines the functional importance of the gene and its significance to *E. faecium*:
 <table>
@@ -484,31 +486,31 @@ Table 2: Exploring the gene ontology of the genes outlines in *Table 1*, this ta
     </tr>
     <tr>
       <td>1</td>
-      <td>↑</td>
+      <td>↓</td>
       <td>fabD</td>
       <td>Involved in fatty acid biosynthesis</td>
-      <td>Upregulation may indicate increased membrane synthesis, important for cell growth and division in response to changing environments</td>
+      <td>Downregulation indicates decreased membrane synthesis, limitng cell growth and division, possibly due to an increase of lipids available in the Serum</td>
     </tr>
     <tr>
       <td>2</td>
-      <td>↑</td>
+      <td>↓</td>
       <td>fabF</td>
       <td>Catalyzes an essential step in fatty acid elongation</td>
-      <td>Upregulation supports the same processes as <i>fabD</i></td>
+      <td>Downregulation limits the same processes as <i>fabD</i></td>
     </tr>
     <tr>
       <td>3</td>
-      <td>↑</td>
+      <td>↓</td>
       <td>accB</td>
       <td>Critical in the carboxylation of acetyl-CoA to malonyl-CoA, a key step in fatty acid synthesis.</td>
-      <td>Upregulation indicates an increased need for fatty acid production</td>
+      <td>Downregulation indicates an decreased need for fatty acid production</td>
     </tr>
     <tr>
       <td>4</td>
-      <td>↑</td>
+      <td>↓</td>
       <td>accD</td>
       <td>Another subunit of acetyl-CoA carboxylase complex, involved in fatty acid synthesis</td>
-      <td>Supports the same processes as <i>accB</i></td>
+      <td>Same implication as in <i>accB</i></td>
     </tr>
     <tr>
       <td>5</td>
@@ -547,10 +549,10 @@ Table 2: Exploring the gene ontology of the genes outlines in *Table 1*, this ta
     </tr>
     <tr>
       <td>10</td>
-      <td>↑</td>
+      <td>↓</td>
       <td>ahpC</td>
       <td>Involved in oxidative stress response, reducing peroxides</td>
-      <td>Upregulation suggests increased oxidative stress, potentially due to the host immune response</td>
+      <td>Downregulation suggests decreased oxidative stress</td>
     </tr>
     <tr>
       <td colspan="5" align="center">Genes not in <a href src="https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4299-9">Zhang et al., 2017</a></td>
@@ -564,17 +566,17 @@ Table 2: Exploring the gene ontology of the genes outlines in *Table 1*, this ta
     </tr>
     <tr>
       <td>12</td>
-      <td>↑</td>
+      <td>↓</td>
       <td>fabG</td>
       <td>Part of the fatty acid synthesis pathway</td>
-      <td>Upregulation suggests a need for more membrane lipid production, which is essential for cell growth and division</td>
+      <td>Downregulation suggests a decreased membrane lipid production, used in cell growth and division</td>
     </tr>
     <tr>
       <td>13</td>
-      <td>↑</td>
+      <td>↓</td>
       <td>fabZ</td>
       <td>Another enzyme in the fatty acid biosynthesis pathway</td>
-      <td>Upregulation indicates a coordinated increase in fatty acid synthesis enzymes, essential for maintaining cell membrane integrity</td>
+      <td>Downregulation indicates a decrease fatty acid synthesis enzymes, which are essential for maintaining cell membrane integrity</td>
     </tr>
     <tr>
       <td>14</td>
@@ -588,7 +590,7 @@ Table 2: Exploring the gene ontology of the genes outlines in *Table 1*, this ta
       <td>↑</td>
       <td>purS</td>
       <td>Part of the purine biosynthesis pathway</td>
-      <td>As with purC, upregulation signals an increased need for nucleotides</td>
+      <td>As with <i>purC</i>, upregulation signals an increased need for nucleotides</td>
     </tr>
     <tr>
       <td>16</td>
@@ -601,15 +603,15 @@ Table 2: Exploring the gene ontology of the genes outlines in *Table 1*, this ta
       <td>17</td>
       <td>↑</td>
       <td>purF</td>
-      <td></td>
-      <td></td>
+      <td>Involved in purine biosynthesis</td>
+      <td>Upregulation indicates a likely increase in demad for purine production</td>
     </tr>
     <tr>
       <td>18</td>
-      <td>↑</td>
+      <td>↓</td>
       <td>pfkB</td>
-      <td>Catalyzes the first step in purine biosynthesis</td>
-      <td>Upregulation shows increased purine synthesis demand</td>
+      <td>Catalyzes the phosphorylation of fructose-6-phosphate to fructose-1,6-bisphosphate in glycolysis</td>
+      <td>Downregulation shows a shift in metabolic strategy by reducing the reliance on glycolysis for energy production</td>
     </tr>
   </tbody>
 </table>
