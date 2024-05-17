@@ -430,7 +430,7 @@ Output for BUSCO:
   </tr>
 </table>
 
-Table 1: View of the most significant upregulated (↑) or downregulated (↓) genes, where their prokka id has been makkes to the Gene ID (e.g., through RefSeq), as well as the type and description. All annotated results are `CDS` type. Genes left blank could not be located on the NCBI database.
+Table 1: View of the most significant upregulated (`↑`) or downregulated (`↓`) genes, where their prokka id has been makkes to the Gene ID (e.g., through RefSeq), as well as the type and description. All annotated results are coding sequence (CDS) types. Genes left blank could not be located on the NCBI database.
 |  | ↑↓ | Prokka ID | Gene ID | Gene | Description | 
 |-:|:--:|---|:---:|:---:|:---|
 | 1 | ↑ | INEALPGP_00539 | [`RefSeq:YP_005353686.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005353686.1?report=genpept) |  | sodium/galactoside symporter  | 
@@ -464,3 +464,154 @@ Table 1: View of the most significant upregulated (↑) or downregulated (↓) g
 | 29 | ↓ | INEALPGP_02770 | [`RefSeq:YP_005354861.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354861.1?report=genpept) | pfkB | hexose kinase  | 
 | 30 | ↓ | INEALPGP_02771 | [`RefSeq:YP_005354862.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354862.1?report=genpept) |  | DeoR-like helix-turn-helix protein  | 
 
+A total of 10 genes found held overlap with the work depicted in [Zhang et al., 2017](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4299-9). These are:
+- `↑` *fabD*, `↑` *fabF*, `↑` *accB*, `↑` *accD*, `↓` *purL*, `↓` *purM*, `↓` *purN*, `↓` *purH*, `↓` *purD*, `↓` *ahpC*
+
+Exploring their gene ontology, the following are the functions associates with the found genes:
+
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>↑↓</th>
+      <th>Gene</th>
+      <th>Function</th>
+      <th>Significance to <em>E. faecium</em></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="5" align="center">Genes common with <a href src="https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4299-9">Zhang et al., 2017</a></td>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>↑</td>
+      <td>fabD</td>
+      <td>Involved in fatty acid biosynthesis</td>
+      <td>Upregulation may indicate increased membrane synthesis, important for cell growth and division in response to changing environments</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>↑</td>
+      <td>fabF</td>
+      <td>Catalyzes an essential step in fatty acid elongation</td>
+      <td>Upregulation supports the same processes as <i>fabD</i></td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>↑</td>
+      <td>accB</td>
+      <td>Critical in the carboxylation of acetyl-CoA to malonyl-CoA, a key step in fatty acid synthesis.</td>
+      <td>Upregulation indicates an increased need for fatty acid production</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>↑</td>
+      <td>accD</td>
+      <td>Another subunit of acetyl-CoA carboxylase complex, involved in fatty acid synthesis</td>
+      <td>Supports the same processes as <i>accB</i></td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>↑</td>
+      <td>purL</td>
+      <td>Enzyme in purine biosynthesis</td>
+      <td>Indicates increased nucleotide synthesis</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>↑</td>
+      <td>purM</td>
+      <td>Part of the purine biosynthesis pathway</td>
+      <td>Upregulation shows increased purine synthesis demand</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>↑</td>
+      <td>purN</td>
+      <td>Another enzyme in the purine synthesis pathway.</td>
+      <td>Upregulation shows increased demand for nucleotide production</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>↑</td>
+      <td>purH</td>
+      <td>Catalyzes the last two steps in the *de novo* purine biosynthesis pathway</td>
+      <td>Upregulation suggests an overall increase in purine nucleotide synthesis</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>↑</td>
+      <td>purD</td>
+      <td>Involved in an early step of purine biosynthesis</td>
+      <td>Indicates high nucleotide synthesis activity</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>↑</td>
+      <td>ahpC</td>
+      <td>Involved in oxidative stress response, reducing peroxides</td>
+      <td>Upregulation suggests increased oxidative stress, potentially due to the host immune response</td>
+    </tr>
+    <tr>
+      <td colspan="5" align="center">Genes not in <a href src="https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4299-9">Zhang et al., 2017</a></td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>↑</td>
+      <td>opp3b</td>
+      <td>Involved in the uptake of oligopeptides from the environment</td>
+      <td>Upregulation could enhance nutrient acquisition and adaptation to nutrient-poor environments</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>↑</td>
+      <td>fabG</td>
+      <td>Part of the fatty acid synthesis pathway</td>
+      <td>Upregulation suggests a need for more membrane lipid production, which is essential for cell growth and division</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>↑</td>
+      <td>fabZ</td>
+      <td>Another enzyme in the fatty acid biosynthesis pathway</td>
+      <td>Upregulation indicates a coordinated increase in fatty acid synthesis enzymes, essential for maintaining cell membrane integrity</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>↑</td>
+      <td>purC</td>
+      <td>Involved in purine biosynthesis</td>
+      <td>Upregulation may indicate a high demand for nucleotides for DNA replication and repair</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>↑</td>
+      <td>purS</td>
+      <td>Part of the purine biosynthesis pathway</td>
+      <td>As with purC, upregulation signals an increased need for nucleotides</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>↑</td>
+      <td>purQ</td>
+      <td>Involved in purine biosynthesis</td>
+      <td>Indicates a demand for increased nucleotide synthesis</td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>↑</td>
+      <td>purF</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>18</td>
+      <td>↑</td>
+      <td>pfkB</td>
+      <td>Catalyzes the first step in purine biosynthesis</td>
+      <td>Upregulation shows increased purine synthesis demand</td>
+    </tr>
+  </tbody>
+</table>
