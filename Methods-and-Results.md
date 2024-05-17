@@ -331,7 +331,7 @@ This script explores the following workflow:
 
 
 
-## [11_HtSeq](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/11_read_count_HtSeq.sh)
+# [11_HtSeq](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/11_read_count_HtSeq.sh)
 
 | [HtSeq documentation](https://htseq.readthedocs.io/en/release_0.9.1/count.html#count) | Version | 2.0.2 | 
 |:---:|:---:|:---:|
@@ -359,7 +359,7 @@ where:
 - `<(sed '/^##FASTA/Q' $prokka)` - Our annotation file to be positioned at `<`. Before using this as input, we remove the FASTA header info programmatically from our `Prokka` annotation to ensure compatibility with invoking the software. Keeping it in will result in an error.
 - `> ...` - writes the output to the specified path
 
-## [12_BUSCO](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/12_QS_Assembly-Annotation_Busco.sh)
+# [12_BUSCO](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/12_QS_Assembly-Annotation_Busco.sh)
 
 | [BUSCO documentation](https://busco.ezlab.org/busco_userguide.html) | Version | 5.5.0 | 
 |:---:|:---:|:---:|
@@ -412,7 +412,7 @@ Output for BUSCO:
 </table>
 
 
-## [13_DESeq2 (Differential Gene Expression)](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/DGE.R)
+# [13_DESeq2 (Differential Gene Expression)](https://github.com/sam-hur/1MB462-GenomeAnalysis/blob/main/code/DGE.R)
 
 | [DESeq2 documentation](https://bioc.ism.ac.jp/packages/2.14/bioc/vignettes/DESeq2/inst/doc/beginner.pdf) | Version | 1.44.0 | 
 |:---:|:---:|:---:|
