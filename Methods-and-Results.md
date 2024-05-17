@@ -482,7 +482,7 @@ Table 2: Exploring the gene ontology of the genes outlines in *Table 1*, this ta
   </thead>
   <tbody>
     <tr>
-      <td colspan="5" align="center">Genes common with <a href src="https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4299-9">Zhang et al., 2017</a></td>
+      <td colspan="5" align="center">Genes common with <a href="https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4299-9">Zhang et al., 2017</a></td>
     </tr>
     <tr>
       <td>1</td>
@@ -555,7 +555,7 @@ Table 2: Exploring the gene ontology of the genes outlines in *Table 1*, this ta
       <td>Downregulation suggests decreased oxidative stress</td>
     </tr>
     <tr>
-      <td colspan="5" align="center">Genes not in <a href src="https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4299-9">Zhang et al., 2017</a></td>
+      <td colspan="5" align="center">Genes not in <a href="https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4299-9">Zhang et al., 2017</a></td>
     </tr>
     <tr>
       <td>11</td>
