@@ -615,3 +615,16 @@ Table 2: Exploring the gene ontology of the genes outlines in *Table 1*, this ta
     </tr>
   </tbody>
 </table>
+
+
+# Additional Analysis: Plasmid identification
+When searching for a simple web interface to perform the plasmid identification on the `Flye` assembly, I came across [this](https://www.reddit.com/r/bioinformatics/comments/179uyc5/finding_plasmids_in_rast/) post, mentioning `Plasmidfinder` as a simple tool for plasmid discovery. This was ran with default parameters, using the `assembly.fasta` file from the [Flye assembly](#04_Flye). This provided the following [report](https://cge.food.dtu.dk//cgi-bin/webface.fcgi?jobid=66473BB700006C2A8AAA16FC):
+
+<table style="border-collapse: collapse; border: none;">
+  <tr>
+     <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/08c018cb-2958-42c6-a430-37e9737207f5">
+     <br />
+     Figure 9. Report detailing the matching plasmids from the `Flye` assembly.
+  </tr>
+</table>
+
