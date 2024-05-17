@@ -467,9 +467,7 @@ Table 1: View of the most significant upregulated (`↑`) or downregulated (`↓
 A total of 10 genes found held overlap with the work depicted in [Zhang et al., 2017](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4299-9). These are:
 - `↑` *fabD*, `↑` *fabF*, `↑` *accB*, `↑` *accD*, `↓` *purL*, `↓` *purM*, `↓` *purN*, `↓` *purH*, `↓` *purD*, `↓` *ahpC*
 
-Exploring their gene ontology, the following are the functions associates with the found genes:
-
-
+Table 2: Exploring the gene ontology of the genes outlines in *Table 1*, this table outlines the functional importance of the gene and its significance to *E. faecium*:
 <table>
   <thead>
     <tr>
