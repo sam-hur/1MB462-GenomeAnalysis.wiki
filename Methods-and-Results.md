@@ -625,3 +625,21 @@ When searching for a simple web interface to perform the plasmid identification 
   </tr>
 </table>
 
+# Antibiotic Resistance identification
+Very similar to the previous step, antibiotic resistance was done via a web interface ([ResFinder](http://genepi.food.dtu.dk/resfinder). The species was set to the study species *E. faecium* and the remainder of the parameters were left as default, using the `assembly.fasta` file from the [Flye assembly](#04_Flye). ResFinder provided the following [report](http://genepi.food.dtu.dk/resfinder/job/gjugnxx0xe6nfyyiltzdzyyrfb9sfijg):
+
+<table style="border-collapse: collapse; border: none;">
+  <tr>
+     <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/bd5c8742-a270-476f-8c33-4ff0e7ba1e48">
+     <br />
+     Figure 10. All matching antimicrobial agents expressed in the Flye assembly, along with their topological class, and the degree of resistance across the whole genome. A link is provided with the genetic background of the gene, showing specific genes/mutations associated with the particular resistance (if any).
+  </tr>
+</table>
+
+<table style="border-collapse: collapse; border: none;">
+  <tr>
+     <td style="border: none;"><img src="https://github.com/sam-hur/1MB462-GenomeAnalysis/assets/83226062/8d241cbf-05ef-4b66-8c57-967c1b7ecb41">
+     <br />
+     Figure 11. An overview of the identity match to the specific resistance genes found, the identity of the sequence with the reference as well as information pertaining to its location (contig number), corresponding phenotypes, PubMed ID (PMID), and accession number of the gene. The Notes column is showing secondary information (e.g., describing its function).
+  </tr>
+</table>
