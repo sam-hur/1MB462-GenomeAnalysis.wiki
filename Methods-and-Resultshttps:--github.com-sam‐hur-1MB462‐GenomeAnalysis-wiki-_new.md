@@ -442,7 +442,7 @@ Table 1: View of the most significant upregulated (`↑`) or downregulated (`↓
 | 9 | ↑ | INEALPGP_02388 | [`RefSeq:YP_005354309.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354309.1?report=genpept) | purN | Phosphoribosylglycinamide formyltransferase |
 | 10 | ↑ | INEALPGP_02389 | [`RefSeq:YP_005354308.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354308.1?report=genpept) | purH | bifunctional purine biosynthesis protein PurH |
 | 11 | ↑ | INEALPGP_02390 | [`RefSeq:YP_005354307.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354307.1?report=genpept) | purD | Phosphoribosylamine--glycine ligase |
-| 12 | ↑ | INEALPGP_02443 | `NA` | CDS | Hypothetical Protein |
+| 12 | ↑ | INEALPGP_02443 | `NA` |  | Hypothetical Protein |
 | 13 | ↑ | INEALPGP_02651 | [`RefSeq:YP_005354680.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354680.1?report=genpept) |  | short chain dehydrogenase/reductase family oxidoreductase |
 | 14 | ↑ | INEALPGP_02654 | [`RefSeq:YP_005354683.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354683.1?report=genpept) |  | glycosyl transferase family protein |
 | 15 | ↑ | INEALPGP_02655 | [`RefSeq:YP_005354684.1`](https://www.ncbi.nlm.nih.gov/protein/YP_005354684.1?report=genpept) |  | glycosyl transferase family protein |
